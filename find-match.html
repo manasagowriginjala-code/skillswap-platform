@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find Your Best Skill Match | SkillSwap</title>
+
+    <meta
+        name="description"
+        content="Find the right person to exchange skills with, learn from a mentor, or start your learning journey."
+    >
+
+    <link rel="stylesheet" href="find-match.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     BACKGROUND
+========================================================= -->
+
+<div class="page-bg">
+
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <div class="bg-grid"></div>
+
+</div>
+
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header class="match-navbar">
+
+    <a href="index.html" class="match-brand">
+
+        <div class="brand-symbol">
+            <span>↗</span>
+            <span>↙</span>
+        </div>
+
+        <div>
+            Skill<span>Swap</span>
+        </div>
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="explore.html">
+            Explore
+        </a>
+
+        <a href="how-it-works.html">
+            How It Works
+        </a>
+
+        <a href="community.html">
+            Community
+        </a>
+
+        <a
+            href="find-match.html"
+            class="active"
+        >
+            Find Match
+        </a>
+
+    </nav>
+
+
+    <div class="nav-right">
+
+        <button
+            class="profile-nav-btn"
+            onclick="window.location.href='profile.html'"
+        >
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<main>
+
+
+<section class="match-hero">
+
+    <div class="hero-badge">
+
+        <span class="live-dot"></span>
+
+        SMART SKILL MATCHING
+
+    </div>
+
+
+    <h1>
+
+        Find the person who can
+
+        <span>
+            help you grow.
+        </span>
+
+    </h1>
+
+
+    <p>
+
+        Tell SkillSwap what you want to learn and what
+        you can share. We'll help you discover the most
+        meaningful path — skill exchange, learning or mentorship.
+
+    </p>
+
+
+    <!-- TRUST SIGNALS -->
+
+    <div class="hero-mini-stats">
+
+        <div>
+            <strong id="availablePeople">0</strong>
+            <span>people available</span>
+        </div>
+
+        <div>
+            <strong id="availableSkills">0</strong>
+            <span>skills indexed</span>
+        </div>
+
+        <div>
+            <strong>24/7</strong>
+            <span>matching system</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PURPOSE SELECTOR
+========================================================= -->
+
+<section class="purpose-section">
+
+    <div class="section-mini-title">
+        <span>01</span>
+        START WITH YOUR PURPOSE
+    </div>
+
+
+    <div class="purpose-grid">
+
+
+        <button
+            class="purpose-card active"
+            data-purpose="exchange"
+        >
+
+            <div class="purpose-icon purple">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Exchange a Skill
+                </h3>
+
+                <p>
+                    I know something and want to learn something in return.
+                </p>
+
+            </div>
+
+            <i class="fa-solid fa-check purpose-check"></i>
+
+        </button>
+
+
+        <button
+            class="purpose-card"
+            data-purpose="learn"
+        >
+
+            <div class="purpose-icon blue">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Learn a Skill
+                </h3>
+
+                <p>
+                    I want to learn from someone who already knows it.
+                </p>
+
+            </div>
+
+            <i class="fa-solid fa-check purpose-check"></i>
+
+        </button>
+
+
+        <button
+            class="purpose-card"
+            data-purpose="beginner"
+        >
+
+            <div class="purpose-icon green">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Start From Zero
+                </h3>
+
+                <p>
+                    I don't have a skill yet. Help me find my starting point.
+                </p>
+
+            </div>
+
+            <i class="fa-solid fa-check purpose-check"></i>
+
+        </button>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SEARCH BUILDER
+========================================================= -->
+
+<section class="search-section">
+
+
+    <div class="section-mini-title">
+        <span>02</span>
+        BUILD YOUR MATCH
+    </div>
+
+
+    <div class="search-card">
+
+
+        <!-- EXCHANGE INPUT -->
+
+        <div
+            class="skill-input-box"
+            id="teachBox"
+        >
+
+            <label>
+
+                <span class="label-icon">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </span>
+
+                I can teach
+
+                <small>
+                    OPTIONAL FOR BEGINNERS
+                </small>
+
+            </label>
+
+
+            <div class="input-area">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <input
+                    type="text"
+                    id="teachInput"
+                    placeholder="Example: JavaScript"
+                    autocomplete="off"
+                >
+
+                <button
+                    id="clearTeach"
+                    class="clear-input"
+                    type="button"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <div
+                class="suggestion-box"
+                id="teachSuggestions"
+            ></div>
+
+        </div>
+
+
+        <!-- SWAP ARROW -->
+
+        <div class="swap-symbol">
+
+            <button
+                type="button"
+                id="swapSkills"
+                title="Swap skills"
+            >
+                <i class="fa-solid fa-right-left"></i>
+            </button>
+
+        </div>
+
+
+        <!-- LEARN INPUT -->
+
+        <div class="skill-input-box">
+
+            <label>
+
+                <span class="label-icon learn-label">
+                    <i class="fa-solid fa-bullseye"></i>
+                </span>
+
+                I want to learn
+
+                <small>
+                    REQUIRED
+                </small>
+
+            </label>
+
+
+            <div class="input-area">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="learnInput"
+                    placeholder="Example: Python"
+                    autocomplete="off"
+                >
+
+                <button
+                    id="clearLearn"
+                    class="clear-input"
+                    type="button"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <div
+                class="suggestion-box"
+                id="learnSuggestions"
+            ></div>
+
+        </div>
+
+
+        <!-- FIND BUTTON -->
+
+        <button
+            class="find-button"
+            id="findButton"
+        >
+
+            <span class="find-icon">
+                ✦
+            </span>
+
+            <span>
+                Find My Best Match
+            </span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+
+    </div>
+
+
+    <!-- QUICK SKILLS -->
+
+    <div class="quick-skills">
+
+        <span>
+            Popular:
+        </span>
+
+        <button data-skill="Python">Python</button>
+        <button data-skill="JavaScript">JavaScript</button>
+        <button data-skill="DSA">DSA</button>
+        <button data-skill="UI/UX">UI/UX</button>
+        <button data-skill="React">React</button>
+        <button data-skill="Communication">Communication</button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     MATCH LOADING
+========================================================= -->
+
+<section
+    class="matching-loader"
+    id="matchingLoader"
+>
+
+    <div class="loader-ring">
+        <span></span>
+    </div>
+
+    <h2>
+        Understanding your goal...
+    </h2>
+
+    <p id="loaderMessage">
+        Looking through SkillSwap's community.
+    </p>
+
+    <div class="loader-steps">
+
+        <span class="loader-step active">
+            Checking skills
+        </span>
+
+        <span class="loader-step">
+            Comparing goals
+        </span>
+
+        <span class="loader-step">
+            Calculating compatibility
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESULTS
+========================================================= -->
+
+<section
+    class="results-section"
+    id="resultsSection"
+>
+
+
+    <div class="results-header">
+
+        <div>
+
+            <span class="result-label">
+                YOUR MATCH RESULTS
+            </span>
+
+            <h2 id="resultHeading">
+                People who match your goal
+            </h2>
+
+            <p id="resultSubheading">
+                Based on your skills and learning goal.
+            </p>
+
+        </div>
+
+
+        <div class="result-controls">
+
+            <button
+                class="sort-button"
+                id="sortButton"
+            >
+                <i class="fa-solid fa-sliders"></i>
+                Best Match
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- RESULT SUMMARY -->
+
+    <div class="match-summary">
+
+        <div class="summary-item">
+
+            <span class="summary-icon">
+                🎯
+            </span>
+
+            <div>
+
+                <strong id="matchCount">
+                    0
+                </strong>
+
+                <small>
+                    potential matches
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="summary-divider"></div>
+
+
+        <div class="summary-item">
+
+            <span class="summary-icon">
+                ⚡
+            </span>
+
+            <div>
+
+                <strong id="bestScore">
+                    0%
+                </strong>
+
+                <small>
+                    best compatibility
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="summary-divider"></div>
+
+
+        <div class="summary-item">
+
+            <span class="summary-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong id="mentorCount">
+                    0
+                </strong>
+
+                <small>
+                    mentors available
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RESULTS CONTAINER -->
+
+    <div
+        class="results-grid"
+        id="resultsGrid"
+    ></div>
+
+
+    <!-- NO RESULT -->
+
+    <div
+        class="no-result"
+        id="noResult"
+    >
+
+        <div class="no-result-icon">
+            <i class="fa-solid fa-compass"></i>
+        </div>
+
+        <h3>
+            We couldn't find an exact match yet.
+        </h3>
+
+        <p>
+            Don't worry. Your learning journey doesn't stop here.
+        </p>
+
+
+        <div class="fallback-actions">
+
+            <button id="broaderSearch">
+                <i class="fa-solid fa-earth-americas"></i>
+                Search broader community
+            </button>
+
+            <button id="relatedSkills">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                Explore related skills
+            </button>
+
+            <button id="notifyMatch">
+                <i class="fa-regular fa-bell"></i>
+                Notify me when available
+            </button>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- =========================================================
+     BEGINNER PATH
+========================================================= -->
+
+<section
+    class="beginner-path"
+    id="beginnerPath"
+>
+
+    <div class="beginner-path-content">
+
+        <div class="path-badge">
+            🌱 BEGINNING YOUR JOURNEY
+        </div>
+
+        <h2>
+            You don't need a skill
+            <span>to begin.</span>
+        </h2>
+
+        <p>
+            Build your first skill through challenges,
+            consistency and free community mentorship.
+        </p>
+
+
+        <div class="path-cards">
+
+
+            <div class="path-card">
+
+                <span>
+                    01
+                </span>
+
+                <div>
+                    <strong>
+                        Take a challenge
+                    </strong>
+
+                    <small>
+                        Practice your logical thinking.
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="path-card">
+
+                <span>
+                    02
+                </span>
+
+                <div>
+                    <strong>
+                        Build consistency
+                    </strong>
+
+                    <small>
+                        Earn points and improve your rank.
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="path-card">
+
+                <span>
+                    03
+                </span>
+
+                <div>
+                    <strong>
+                        Unlock mentorship
+                    </strong>
+
+                    <small>
+                        Get guidance from a suitable mentor.
+                    </small>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="path-actions">
+
+            <button
+                onclick="window.location.href='challenges.html'"
+            >
+                Explore Challenges
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button
+                class="secondary-path-btn"
+                onclick="window.location.href='mentors.html'"
+            >
+                Find a Mentor
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =========================================================
+     PROFILE PREVIEW MODAL
+========================================================= -->
+
+<div
+    class="modal-overlay"
+    id="profileModal"
+>
+
+    <div class="profile-modal">
+
+        <button
+            class="modal-close"
+            id="closeModal"
+        >
+            ×
+        </button>
+
+
+        <div id="modalContent"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     TOAST
+========================================================= -->
+
+<div
+    class="match-toast"
+    id="matchToast"
+>
+
+    <div class="toast-symbol">
+        ✓
+    </div>
+
+    <div>
+
+        <strong id="toastTitle">
+            Match saved
+        </strong>
+
+        <p id="toastMessage">
+            Added to your SkillSwap journey.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="find-match.js"></script>
+
+</body>
+</html>

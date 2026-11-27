@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SkillSwap</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<!-- ================= APP ================= -->
+
+<div class="app">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">
+                <span>↗</span>
+                <span>↙</span>
+            </div>
+
+            <div>
+                <strong>Skill<span>Swap</span></strong>
+                <small>Knowledge Network</small>
+            </div>
+        </div>
+
+
+        <div class="profile-mini">
+
+            <div class="profile-avatar">
+                M
+                <span class="online-dot"></span>
+            </div>
+
+            <div>
+                <strong id="sidebarUserName">Manasa</strong>
+                <span>Explorer</span>
+            </div>
+
+            <button onclick="openNotifications()" aria-label="Notifications">
+                <i class="fa-regular fa-bell"></i>
+            </button>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-label">WORKSPACE</p>
+
+            <a href="dashboard.html" class="nav-link active">
+                <i class="fa-solid fa-grid-2"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="find-match.html" class="nav-link">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Find My Match</span>
+                <b class="nav-badge">AI</b>
+            </a>
+
+            <a href="explore.html" class="nav-link">
+                <i class="fa-solid fa-compass"></i>
+                <span>Explore Skills</span>
+            </a>
+
+            <a href="free-mentors.html" class="nav-link">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Free Mentors</span>
+            </a>
+
+            <a href="challenges.html" class="nav-link">
+                <i class="fa-solid fa-trophy"></i>
+                <span>Challenges</span>
+            </a>
+
+
+            <p class="nav-label second">CONNECT</p>
+
+            <a href="messages.html" class="nav-link">
+                <i class="fa-regular fa-comments"></i>
+                <span>Messages</span>
+                <b class="message-count">3</b>
+            </a>
+
+            <a href="swaps.html" class="nav-link">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <span>My Swaps</span>
+            </a>
+
+
+            <p class="nav-label second">ACCOUNT</p>
+
+            <a href="profile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My Profile</span>
+            </a>
+
+            <a href="settings.html" class="nav-link">
+                <i class="fa-solid fa-sliders"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+                    <i class="fa-solid fa-sparkles"></i>
+                </div>
+
+                <strong>Make your profile shine</strong>
+
+                <p>
+                    Complete your profile to improve your matches.
+                </p>
+
+                <button onclick="goProfile()">
+                    Complete Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+            <button class="logout-button" onclick="logout()">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Logout</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button
+                class="mobile-menu"
+                id="mobileMenu"
+                onclick="toggleSidebar()"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <div class="breadcrumb">
+                <span>Workspace</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <strong>Dashboard</strong>
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button
+                    class="top-icon"
+                    onclick="openSearch()"
+                    aria-label="Search"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button
+                    class="top-icon notification-button"
+                    onclick="openNotifications()"
+                    aria-label="Notifications"
+                >
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="top-profile" onclick="goProfile()">
+
+                    <div class="top-avatar">
+                        M
+                    </div>
+
+                    <div>
+                        <strong>Manasa</strong>
+                        <span>Explorer</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <div class="dashboard-container">
+
+
+            <!-- WELCOME -->
+
+            <section class="welcome-row">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <span class="live-pulse"></span>
+                        YOUR PERSONAL LEARNING SPACE
+                    </div>
+
+                    <h1>
+                        Good evening,
+                        <span id="welcomeName">Manasa</span> 👋
+                    </h1>
+
+                    <p>
+                        Your next skill exchange could be
+                        closer than you think.
+                    </p>
+
+                </div>
+
+
+                <div class="date-card">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <div>
+                        <strong id="currentDate">
+                            Thursday, August 29
+                        </strong>
+
+                        <span>
+                            Keep your learning streak alive
+                        </span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= QUICK ACTIONS ================= -->
+
+            <section class="quick-actions">
+
+                <button onclick="goTo('find-match.html')">
+
+                    <div class="quick-icon purple">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                    <div>
+                        <strong>Find My Match</strong>
+                        <span>Discover compatible learners</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </button>
+
+
+                <button onclick="goTo('explore.html')">
+
+                    <div class="quick-icon blue">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+
+                    <div>
+                        <strong>Explore Skills</strong>
+                        <span>Discover something new</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </button>
+
+
+                <button onclick="goTo('free-mentors.html')">
+
+                    <div class="quick-icon green">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+
+                    <div>
+                        <strong>Find a Mentor</strong>
+                        <span>Get guidance from experts</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </button>
+
+
+                <button onclick="goTo('challenges.html')">
+
+                    <div class="quick-icon orange">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <div>
+                        <strong>Daily Challenge</strong>
+                        <span>Build your consistency</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </button>
+
+            </section>
+
+
+            <!-- ================= STAT CARDS ================= -->
+
+            <section class="stats-grid">
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon purple-bg">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+
+                        <span class="trend positive">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            12%
+                        </span>
+
+                    </div>
+
+                    <strong class="counter" data-value="4">0</strong>
+
+                    <span>Active Skill Swaps</span>
+
+                    <div class="stat-footer">
+                        <span>2 awaiting response</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon blue-bg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <span class="trend positive">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            8%
+                        </span>
+
+                    </div>
+
+                    <strong class="counter" data-value="7">0</strong>
+
+                    <span>Skills Learning</span>
+
+                    <div class="stat-footer">
+                        <span>3 sessions this week</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon green-bg">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+
+                        <span class="trend neutral">
+                            Level 6
+                        </span>
+
+                    </div>
+
+                    <strong class="counter" data-value="1240">0</strong>
+
+                    <span>Learning XP</span>
+
+                    <div class="stat-footer">
+                        <span>260 XP to next level</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon orange-bg">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+
+                        <span class="trend hot">
+                            ON FIRE
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        12
+                    </strong>
+
+                    <span>Day Streak</span>
+
+                    <div class="stat-footer">
+                        <span>Best: 18 days</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- ================= MAIN GRID ================= -->
+
+            <section class="dashboard-grid">
+
+
+                <!-- ================= MATCH CARD ================= -->
+
+                <article class="panel match-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-kicker">
+                                SMART DISCOVERY
+                            </span>
+
+                            <h2>
+                                Your top skill match
+                            </h2>
+                        </div>
+
+                        <button
+                            class="text-button"
+                            onclick="goTo('find-match.html')"
+                        >
+                            View all
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="match-profile">
+
+                        <div class="match-avatar">
+                            G
+                            <span class="online"></span>
+                        </div>
+
+                        <div class="match-person">
+
+                            <div class="name-line">
+
+                                <h3>Gowri</h3>
+
+                                <span class="verified">
+                                    <i class="fa-solid fa-check"></i>
+                                    Verified
+                                </span>
+
+                            </div>
+
+                            <p>
+                                Python Developer · DSA Enthusiast
+                            </p>
+
+                            <div class="match-tags">
+                                <span>Python</span>
+                                <span>DSA</span>
+                                <span>Problem Solving</span>
+                            </div>
+
+                        </div>
+
+                        <div class="match-score">
+
+                            <strong>94%</strong>
+
+                            <span>match</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="compatibility">
+
+                        <div class="compatibility-title">
+                            <span>Why this match?</span>
+                            <strong>Excellent fit</strong>
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:94%"></span>
+                        </div>
+
+                        <div class="match-reasons">
+
+                            <div>
+                                <i class="fa-solid fa-check"></i>
+                                She can teach <strong>Python</strong>
+                            </div>
+
+                            <div>
+                                <i class="fa-solid fa-check"></i>
+                                She wants to learn <strong>JavaScript</strong>
+                            </div>
+
+                            <div>
+                                <i class="fa-solid fa-check"></i>
+                                Similar learning schedule
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="match-actions">
+
+                        <button
+                            class="primary-small"
+                            onclick="sendSwapRequest('Gowri')"
+                        >
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            Propose Skill Swap
+                        </button>
+
+                        <button
+                            class="secondary-small"
+                            onclick="viewMatch('Gowri')"
+                        >
+                            View Profile
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= PROFILE PROGRESS ================= -->
+
+                <article class="panel profile-progress-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-kicker">
+                                PROFILE HEALTH
+                            </span>
+
+                            <h2>
+                                Your skill identity
+                            </h2>
+                        </div>
+
+                        <button
+                            class="icon-button"
+                            onclick="goProfile()"
+                        >
+                            <i class="fa-solid fa-pen"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="profile-progress">
+
+                        <div class="progress-ring">
+
+                            <svg viewBox="0 0 120 120">
+
+                                <circle
+                                    class="ring-bg"
+                                    cx="60"
+                                    cy="60"
+                                    r="50"
+                                ></circle>
+
+                                <circle
+                                    class="ring-value"
+                                    cx="60"
+                                    cy="60"
+                                    r="50"
+                                ></circle>
+
+                            </svg>
+
+                            <div>
+                                <strong>78%</strong>
+                                <span>Complete</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-progress-info">
+
+                            <strong>
+                                Almost there!
+                            </strong>
+
+                            <p>
+                                Complete your profile to get
+                                more relevant matches.
+                            </p>
+
+                            <button onclick="goProfile()">
+                                Finish profile
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="completion-items">
+
+                        <div class="done">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Basic information
+                        </div>
+
+                        <div class="done">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Skills
+                        </div>
+
+                        <div class="done">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Learning goals
+                        </div>
+
+                        <div>
+                            <i class="fa-regular fa-circle"></i>
+                            Availability
+                        </div>
+
+                        <div>
+                            <i class="fa-regular fa-circle"></i>
+                            Bio
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= MY SKILLS ================= -->
+
+                <article class="panel skills-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-kicker">
+                                YOUR SKILL MAP
+                            </span>
+
+                            <h2>
+                                Teach & Learn
+                            </h2>
+                        </div>
+
+                        <button
+                            class="text-button"
+                            onclick="goProfile()"
+                        >
+                            Manage
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="skill-columns">
+
+                        <div class="skill-column">
+
+                            <div class="column-title teach">
+                                <i class="fa-solid fa-share"></i>
+                                I can teach
+                            </div>
+
+                            <div class="skill-item">
+                                <span>HTML & CSS</span>
+                                <b>Advanced</b>
+                            </div>
+
+                            <div class="skill-item">
+                                <span>JavaScript</span>
+                                <b>Intermediate</b>
+                            </div>
+
+                            <div class="skill-item">
+                                <span>Git & GitHub</span>
+                                <b>Intermediate</b>
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-column">
+
+                            <div class="column-title learn">
+                                <i class="fa-solid fa-seedling"></i>
+                                I want to learn
+                            </div>
+
+                            <div class="skill-item">
+                                <span>React</span>
+                                <b>Beginner</b>
+                            </div>
+
+                            <div class="skill-item">
+                                <span>Node.js</span>
+                                <b>Beginner</b>
+                            </div>
+
+                            <div class="skill-item">
+                                <span>System Design</span>
+                                <b>Exploring</b>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= CHALLENGE ================= -->
+
+                <article class="panel challenge-panel">
+
+                    <div class="challenge-glow"></div>
+
+                    <div class="challenge-content">
+
+                        <div class="challenge-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <div class="challenge-copy">
+
+                            <span>
+                                TODAY'S CHALLENGE
+                            </span>
+
+                            <h2>
+                                Logic Sprint #18
+                            </h2>
+
+                            <p>
+                                A 7-minute problem-solving
+                                challenge awaits you.
+                            </p>
+
+                            <div class="challenge-meta">
+
+                                <span>
+                                    <i class="fa-regular fa-clock"></i>
+                                    7 min
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    +100 XP
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-users"></i>
+                                    248 joined
+                                </span>
+
+                            </div>
+
+                            <button
+                                class="challenge-button"
+                                onclick="goTo('challenges.html')"
+                            >
+                                Take today's challenge
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="challenge-streak">
+
+                            <span>STREAK</span>
+
+                            <strong>
+                                12 🔥
+                            </strong>
+
+                            <small>
+                                days
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= ACTIVITY ================= -->
+
+                <article class="panel activity-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-kicker">
+                                RECENT ACTIVITY
+                            </span>
+
+                            <h2>
+                                Your journey
+                            </h2>
+                        </div>
+
+                        <button class="text-button">
+                            History
+                        </button>
+
+                    </div>
+
+
+                    <div class="activity-list" id="activityList">
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon purple-bg">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <div>
+                                <strong>
+                                    Challenge completed
+                                </strong>
+
+                                <span>
+                                    You earned 100 XP in Logic Sprint #17
+                                </span>
+                            </div>
+
+                            <time>
+                                2h
+                            </time>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon green-bg">
+                                <i class="fa-solid fa-arrows-rotate"></i>
+                            </div>
+
+                            <div>
+                                <strong>
+                                    New match discovered
+                                </strong>
+
+                                <span>
+                                    Gowri matches 94% with your goals
+                                </span>
+                            </div>
+
+                            <time>
+                                5h
+                            </time>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon blue-bg">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <div>
+                                <strong>
+                                    Mentor session completed
+                                </strong>
+
+                                <span>
+                                    You completed a learning session
+                                </span>
+                            </div>
+
+                            <time>
+                                1d
+                            </time>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon orange-bg">
+                                <i class="fa-solid fa-fire"></i>
+                            </div>
+
+                            <div>
+                                <strong>
+                                    Streak extended
+                                </strong>
+
+                                <span>
+                                    Your learning streak reached 12 days
+                                </span>
+                            </div>
+
+                            <time>
+                                1d
+                            </time>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ================= LEADERBOARD ================= -->
+
+                <article class="panel leaderboard-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-kicker">
+                                COMMUNITY RANK
+                            </span>
+
+                            <h2>
+                                Your position
+                            </h2>
+                        </div>
+
+                        <button
+                            class="icon-button"
+                            onclick="goTo('challenges.html')"
+                        >
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="rank-display">
+
+                        <div class="rank-number">
+                            #24
+                        </div>
+
+                        <div>
+                            <strong>
+                                Rising Explorer
+                            </strong>
+
+                            <span>
+                                Top 8% this month
+                            </span>
+                        </div>
+
+                        <div class="rank-trend">
+                            ↑ 6
+                        </div>
+
+                    </div>
+
+
+                    <div class="leaderboard-mini">
+
+                        <div class="leader-row">
+                            <span>1</span>
+                            <strong>Ashok</strong>
+                            <b>3000 XP</b>
+                        </div>
+
+                        <div class="leader-row">
+                            <span>2</span>
+                            <strong>Gowri</strong>
+                            <b>2410 XP</b>
+                        </div>
+
+                        <div class="leader-row current">
+                            <span>24</span>
+                            <strong>Manasa</strong>
+                            <b>1240 XP</b>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ================= SEARCH OVERLAY ================= -->
+
+<div class="search-overlay" id="searchOverlay">
+
+    <div class="search-box">
+
+        <button onclick="closeSearch()" class="close-search">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span>
+            QUICK SEARCH
+        </span>
+
+        <h2>
+            What are you looking for?
+        </h2>
+
+        <div class="search-input">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                id="globalSearch"
+                type="text"
+                placeholder="Search skills, mentors, challenges..."
+                autocomplete="off"
+            >
+
+            <kbd>ESC</kbd>
+
+        </div>
+
+        <div class="search-suggestions">
+
+            <button onclick="searchSkill('Python')">
+                Python
+            </button>
+
+            <button onclick="searchSkill('React')">
+                React
+            </button>
+
+            <button onclick="searchSkill('UI/UX')">
+                UI/UX
+            </button>
+
+            <button onclick="searchSkill('DSA')">
+                DSA
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= NOTIFICATION PANEL ================= -->
+
+<div class="notification-overlay" id="notificationOverlay">
+
+    <div class="notification-panel">
+
+        <div class="notification-header">
+
+            <div>
+                <span>YOUR UPDATES</span>
+                <h2>Notifications</h2>
+            </div>
+
+            <button onclick="closeNotifications()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <div class="notification-list">
+
+            <div class="notification-item unread">
+
+                <div class="notification-icon purple-bg">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <div>
+                    <strong>New skill match</strong>
+                    <p>Gowri is a 94% match for your goals.</p>
+                    <small>10 minutes ago</small>
+                </div>
+
+            </div>
+
+
+            <div class="notification-item unread">
+
+                <div class="notification-icon green-bg">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                </div>
+
+                <div>
+                    <strong>Swap request received</strong>
+                    <p>You have a new skill exchange request.</p>
+                    <small>1 hour ago</small>
+                </div>
+
+            </div>
+
+
+            <div class="notification-item">
+
+                <div class="notification-icon orange-bg">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div>
+                    <strong>Challenge reminder</strong>
+                    <p>Today's Logic Sprint is waiting for you.</p>
+                    <small>3 hours ago</small>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button
+            class="mark-read"
+            onclick="markNotificationsRead()"
+        >
+            Mark all as read
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TOAST ================= -->
+
+<div class="toast" id="toast">
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+        <strong id="toastTitle">Done</strong>
+        <span id="toastMessage">Action completed.</span>
+    </div>
+
+</div>
+
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

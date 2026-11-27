@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Messages — SkillSwap</title>
+
+    <link rel="stylesheet" href="messages.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-top">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">⇄</span>
+                <span>Skill<span>Swap</span></span>
+            </a>
+
+            <div class="sidebar-title">
+                MESSAGES
+            </div>
+
+            <button class="new-chat-btn" id="newChatBtn">
+                <span>＋</span>
+                New conversation
+            </button>
+
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="chatSearch"
+                placeholder="Search conversations..."
+            >
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="chat-filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="unread">
+                Unread
+            </button>
+
+            <button class="filter" data-filter="online">
+                Online
+            </button>
+
+        </div>
+
+
+        <!-- CONVERSATIONS -->
+        <div class="conversation-list" id="conversationList">
+
+
+            <!-- ASHOK -->
+
+            <div
+                class="conversation active"
+                data-name="Ashok"
+                data-status="online"
+                data-unread="true"
+            >
+
+                <div class="avatar avatar-ashok">
+                    A
+                    <span class="online-dot"></span>
+                </div>
+
+                <div class="conversation-info">
+
+                    <div class="conversation-name-row">
+
+                        <strong>Ashok</strong>
+
+                        <span class="time">
+                            2m
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Perfect! Let's start with React.
+                    </p>
+
+                </div>
+
+                <span class="unread-count">
+                    2
+                </span>
+
+            </div>
+
+
+            <!-- GOWRI -->
+
+            <div
+                class="conversation"
+                data-name="Gowri"
+                data-status="online"
+                data-unread="false"
+            >
+
+                <div class="avatar avatar-gowri">
+                    G
+                    <span class="online-dot"></span>
+                </div>
+
+                <div class="conversation-info">
+
+                    <div class="conversation-name-row">
+
+                        <strong>Gowri</strong>
+
+                        <span class="time">
+                            18m
+                        </span>
+
+                    </div>
+
+                    <p>
+                        I can help you with Python DSA.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SANTOSH -->
+
+            <div
+                class="conversation"
+                data-name="Santosh"
+                data-status="offline"
+                data-unread="true"
+            >
+
+                <div class="avatar avatar-santosh">
+                    S
+                </div>
+
+                <div class="conversation-info">
+
+                    <div class="conversation-name-row">
+
+                        <strong>Santosh</strong>
+
+                        <span class="time">
+                            1h
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Are you available tomorrow?
+                    </p>
+
+                </div>
+
+                <span class="unread-count">
+                    1
+                </span>
+
+            </div>
+
+
+            <!-- KISHORE -->
+
+            <div
+                class="conversation"
+                data-name="Kishore"
+                data-status="offline"
+                data-unread="false"
+            >
+
+                <div class="avatar avatar-kishore">
+                    K
+                </div>
+
+                <div class="conversation-info">
+
+                    <div class="conversation-name-row">
+
+                        <strong>Kishore</strong>
+
+                        <span class="time">
+                            3h
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Thanks for the resource!
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SATYA -->
+
+            <div
+                class="conversation"
+                data-name="Satya"
+                data-status="online"
+                data-unread="false"
+            >
+
+                <div class="avatar avatar-satya">
+                    S
+                    <span class="online-dot"></span>
+                </div>
+
+                <div class="conversation-info">
+
+                    <div class="conversation-name-row">
+
+                        <strong>Satya</strong>
+
+                        <span class="time">
+                            Yesterday
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Your DSA challenge looks great!
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <a href="dashboard.html">
+                <span>⌂</span>
+                Dashboard
+            </a>
+
+            <a href="profile.html">
+                <span>◉</span>
+                My Profile
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CHAT -->
+
+    <main class="chat-area">
+
+
+        <!-- CHAT HEADER -->
+
+        <header class="chat-header">
+
+            <div class="chat-person">
+
+                <div class="avatar avatar-ashok large">
+                    A
+                    <span class="online-dot"></span>
+                </div>
+
+                <div>
+
+                    <h2 id="chatPersonName">
+                        Ashok
+                    </h2>
+
+                    <div class="person-status">
+
+                        <span class="status-indicator"></span>
+
+                        <span id="chatStatus">
+                            Online · Active now
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="header-btn"
+                    title="Search"
+                    id="messageSearchBtn"
+                >
+                    ⌕
+                </button>
+
+                <button
+                    class="header-btn"
+                    title="Schedule session"
+                    id="scheduleBtn"
+                >
+                    ◷
+                </button>
+
+                <button
+                    class="header-btn primary"
+                    title="Start learning session"
+                    id="startSessionBtn"
+                >
+                    ▶
+                </button>
+
+                <button
+                    class="header-btn"
+                    title="More"
+                    id="moreBtn"
+                >
+                    ⋮
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- MATCH BANNER -->
+
+        <div class="match-banner">
+
+            <div class="match-check">
+                ✓
+            </div>
+
+            <div class="match-info">
+
+                <strong>
+                    SkillSwap Match
+                </strong>
+
+                <span>
+                    You teach <b>Python</b>
+                    · Ashok teaches <b>React</b>
+                </span>
+
+            </div>
+
+            <div class="match-score">
+                <strong>94%</strong>
+                <span>match</span>
+            </div>
+
+        </div>
+
+
+
+        <!-- MESSAGES -->
+
+        <section
+            class="messages"
+            id="messages"
+        >
+
+            <div class="date-divider">
+                <span>Today</span>
+            </div>
+
+
+            <!-- RECEIVED -->
+
+            <div class="message received">
+
+                <div class="message-avatar">
+                    A
+                </div>
+
+                <div class="message-content">
+
+                    <div class="message-bubble">
+
+                        Hey! 👋
+
+                    </div>
+
+                    <div class="message-time">
+                        6:42 PM
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="message received">
+
+                <div class="message-avatar">
+                    A
+                </div>
+
+                <div class="message-content">
+
+                    <div class="message-bubble">
+
+                        I saw that you want to learn
+                        React. I can help you with it.
+
+                    </div>
+
+                    <div class="message-time">
+                        6:43 PM
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SENT -->
+
+            <div class="message sent">
+
+                <div class="message-content">
+
+                    <div class="message-bubble">
+
+                        Yes! That's exactly what
+                        I'm looking for. 😄
+
+                    </div>
+
+                    <div class="message-time">
+                        6:44 PM
+                        <span class="seen">✓✓</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="message sent">
+
+                <div class="message-content">
+
+                    <div class="message-bubble">
+
+                        I can teach you Python
+                        fundamentals in return.
+
+                    </div>
+
+                    <div class="message-time">
+                        6:45 PM
+                        <span class="seen">✓✓</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="message received">
+
+                <div class="message-avatar">
+                    A
+                </div>
+
+                <div class="message-content">
+
+                    <div class="message-bubble">
+
+                        Perfect! 🔥
+
+                        <br><br>
+
+                        Let's start with React
+                        components and props.
+
+                    </div>
+
+                    <div class="message-time">
+                        6:46 PM
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYPING -->
+
+            <div
+                class="typing-row"
+                id="typingIndicator"
+            >
+
+                <div class="message-avatar">
+                    A
+                </div>
+
+                <div class="typing">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- QUICK SUGGESTIONS -->
+
+        <div class="quick-replies">
+
+            <button>
+                Sounds good 👍
+            </button>
+
+            <button>
+                Let's schedule a session
+            </button>
+
+            <button>
+                Send learning resource
+            </button>
+
+        </div>
+
+
+
+        <!-- MESSAGE COMPOSER -->
+
+        <div class="composer">
+
+            <button
+                class="composer-btn"
+                id="attachBtn"
+                title="Attach"
+            >
+                ＋
+            </button>
+
+            <button
+                class="composer-btn"
+                id="resourceBtn"
+                title="Share resource"
+            >
+                ◫
+            </button>
+
+            <textarea
+                id="messageInput"
+                rows="1"
+                placeholder="Write a message..."
+            ></textarea>
+
+            <button
+                class="emoji-btn"
+                id="emojiBtn"
+            >
+                ☺
+            </button>
+
+            <button
+                class="send-btn"
+                id="sendBtn"
+            >
+                ➤
+            </button>
+
+        </div>
+
+
+        <div class="composer-note">
+
+            🔒 Your conversations are private
+
+        </div>
+
+    </main>
+
+
+
+    <!-- RIGHT INFO PANEL -->
+
+    <aside class="info-panel">
+
+
+        <div class="info-profile">
+
+            <div class="profile-avatar-large">
+                A
+                <span></span>
+            </div>
+
+            <h2>
+                Ashok
+            </h2>
+
+            <p>
+                Full Stack Developer
+            </p>
+
+            <div class="profile-online">
+                ● Online
+            </div>
+
+        </div>
+
+
+        <!-- SKILLS -->
+
+        <div class="info-section">
+
+            <div class="info-title">
+                SKILLS
+            </div>
+
+            <div class="skill-list">
+
+                <span>React</span>
+                <span>Node.js</span>
+                <span>JavaScript</span>
+                <span>MongoDB</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- EXCHANGE -->
+
+        <div class="exchange-card">
+
+            <div class="exchange-title">
+                🔄 Skill Exchange
+            </div>
+
+            <div class="exchange-row">
+
+                <div>
+
+                    <small>
+                        YOU TEACH
+                    </small>
+
+                    <strong>
+                        Python
+                    </strong>
+
+                </div>
+
+                <span>
+                    ⇄
+                </span>
+
+                <div>
+
+                    <small>
+                        YOU LEARN
+                    </small>
+
+                    <strong>
+                        React
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SESSION -->
+
+        <div class="info-section">
+
+            <div class="info-title">
+                NEXT SESSION
+            </div>
+
+            <div class="session-card">
+
+                <div class="session-icon">
+                    ◷
+                </div>
+
+                <div>
+
+                    <strong>
+                        No session scheduled
+                    </strong>
+
+                    <span>
+                        Plan your first exchange
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button
+                class="schedule-full"
+                id="scheduleFullBtn"
+            >
+                Schedule Session →
+            </button>
+
+        </div>
+
+
+        <!-- SHARED -->
+
+        <div class="info-section">
+
+            <div class="info-title">
+                SHARED RESOURCES
+            </div>
+
+            <div class="resource">
+
+                <span class="resource-icon">
+                    ↗
+                </span>
+
+                <div>
+                    <strong>
+                        React Roadmap
+                    </strong>
+
+                    <small>
+                        Shared today
+                    </small>
+                </div>
+
+            </div>
+
+            <div class="resource">
+
+                <span class="resource-icon">
+                    ↗
+                </span>
+
+                <div>
+                    <strong>
+                        Python Basics
+                    </strong>
+
+                    <small>
+                        Shared yesterday
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- REPORT -->
+
+        <button class="report-btn">
+            ⚑ Report / Block
+        </button>
+
+    </aside>
+
+</div>
+
+
+<!-- SESSION MODAL -->
+
+<div
+    class="modal-overlay"
+    id="sessionModal"
+>
+
+    <div class="modal">
+
+        <button
+            class="modal-close"
+            id="closeModal"
+        >
+            ×
+        </button>
+
+        <div class="modal-icon">
+            ◷
+        </div>
+
+        <h2>
+            Schedule a SkillSwap Session
+        </h2>
+
+        <p>
+            Choose a convenient time to exchange
+            your skills with Ashok.
+        </p>
+
+        <label>
+            Date
+            <input type="date" id="sessionDate">
+        </label>
+
+        <label>
+            Time
+            <input type="time" id="sessionTime">
+        </label>
+
+        <button
+            class="confirm-btn"
+            id="confirmSession"
+        >
+            Confirm Session →
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast"
+>
+    <span>✓</span>
+    <div>
+        <strong id="toastTitle">
+            Done
+        </strong>
+
+        <p id="toastMessage">
+            Action completed successfully.
+        </p>
+    </div>
+</div>
+
+
+<script src="messages.js"></script>
+
+</body>
+</html>

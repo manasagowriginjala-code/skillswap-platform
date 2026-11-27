@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Session Complete | SkillSwap</title>
+
+    <link rel="stylesheet" href="session-complete.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="page-shell">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="topbar">
+
+        <a href="dashboard.html" class="brand">
+            <span class="brand-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </span>
+
+            <span>
+                Skill<span>Swap</span>
+            </span>
+        </a>
+
+        <div class="top-actions">
+
+            <span class="session-status">
+                <span class="status-dot"></span>
+                Session completed
+            </span>
+
+            <a href="dashboard.html" class="dashboard-link">
+                <i class="fa-solid fa-grid-2"></i>
+                Dashboard
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="completion-hero">
+
+            <div class="success-orbit">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="success-circle">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span class="floating-icon icon-one">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </span>
+
+                <span class="floating-icon icon-two">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+
+                <span class="floating-icon icon-three">
+                    <i class="fa-solid fa-star"></i>
+                </span>
+
+            </div>
+
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    <i class="fa-solid fa-sparkles"></i>
+                    Exchange completed
+                </span>
+
+                <h1>
+                    You didn't just learn.
+                    <span>You contributed.</span>
+                </h1>
+
+                <p>
+                    Great session! Your knowledge helped someone grow,
+                    and you moved one step closer to mastering your goal.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SESSION SUMMARY ================= -->
+
+        <section class="summary-card">
+
+            <div class="summary-header">
+
+                <div>
+
+                    <span class="section-label">
+                        SESSION SUMMARY
+                    </span>
+
+                    <h2>
+                        Your exchange with
+                        <span id="partnerName">Ashok</span>
+                    </h2>
+
+                </div>
+
+                <div class="completed-badge">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Completed
+                </div>
+
+            </div>
+
+
+            <div class="exchange-flow">
+
+                <div class="person-card">
+
+                    <div class="person-avatar you-avatar">
+                        Y
+                    </div>
+
+                    <div>
+
+                        <small>
+                            YOU TAUGHT
+                        </small>
+
+                        <strong id="taughtSkill">
+                            Python
+                        </strong>
+
+                        <span>
+                            Knowledge shared
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="swap-arrow">
+                    <i class="fa-solid fa-arrows-left-right"></i>
+                </div>
+
+
+                <div class="person-card">
+
+                    <div class="person-avatar partner-avatar">
+                        <span id="partnerInitial">A</span>
+                    </div>
+
+                    <div>
+
+                        <small>
+                            YOU LEARNED
+                        </small>
+
+                        <strong id="learnedSkill">
+                            React
+                        </strong>
+
+                        <span>
+                            New knowledge gained
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SESSION STATS -->
+
+            <div class="session-stats">
+
+                <div class="stat">
+
+                    <div class="stat-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <small>Duration</small>
+                        <strong>48 min</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <div>
+                        <small>Goals completed</small>
+                        <strong>4 / 5</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <div>
+                        <small>XP earned</small>
+                        <strong>+120 XP</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+
+                    <div>
+                        <small>Learning streak</small>
+                        <strong>7 days</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FEEDBACK ================= -->
+
+        <section class="feedback-section">
+
+            <div class="feedback-card">
+
+                <div class="feedback-heading">
+
+                    <span class="feedback-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </span>
+
+                    <div>
+
+                        <span class="section-label">
+                            HELP THE COMMUNITY
+                        </span>
+
+                        <h2>
+                            How was your exchange?
+                        </h2>
+
+                        <p>
+                            Your feedback helps SkillSwap recommend
+                            better learning partners.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RATING -->
+
+                <div class="rating-area">
+
+                    <span class="rating-label">
+                        Rate your partner
+                    </span>
+
+                    <div class="stars" id="ratingStars">
+
+                        <button data-rating="1">
+                            <i class="fa-solid fa-star"></i>
+                        </button>
+
+                        <button data-rating="2">
+                            <i class="fa-solid fa-star"></i>
+                        </button>
+
+                        <button data-rating="3">
+                            <i class="fa-solid fa-star"></i>
+                        </button>
+
+                        <button data-rating="4">
+                            <i class="fa-solid fa-star"></i>
+                        </button>
+
+                        <button data-rating="5">
+                            <i class="fa-solid fa-star"></i>
+                        </button>
+
+                    </div>
+
+                    <span id="ratingText">
+                        Select a rating
+                    </span>
+
+                </div>
+
+
+                <!-- QUICK FEEDBACK -->
+
+                <div class="feedback-tags">
+
+                    <button data-feedback="Helpful">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        Helpful
+                    </button>
+
+                    <button data-feedback="Clear explanation">
+                        <i class="fa-solid fa-comment"></i>
+                        Clear explanation
+                    </button>
+
+                    <button data-feedback="Friendly">
+                        <i class="fa-solid fa-face-smile"></i>
+                        Friendly
+                    </button>
+
+                    <button data-feedback="Well prepared">
+                        <i class="fa-solid fa-check-double"></i>
+                        Well prepared
+                    </button>
+
+                </div>
+
+
+                <textarea
+                    id="feedbackText"
+                    placeholder="Share something about this session... (optional)"
+                    rows="4"
+                ></textarea>
+
+
+                <div class="feedback-actions">
+
+                    <button
+                        class="skip-btn"
+                        id="skipFeedback"
+                    >
+                        Skip for now
+                    </button>
+
+                    <button
+                        class="submit-feedback"
+                        id="submitFeedback"
+                    >
+                        Submit feedback
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PROGRESS ================= -->
+
+        <section class="progress-section">
+
+            <div class="progress-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        YOUR PROGRESS
+                    </span>
+
+                    <h2>
+                        Your learning graph just moved.
+                    </h2>
+
+                </div>
+
+                <span class="level-badge">
+                    Level 8
+                </span>
+
+            </div>
+
+
+            <div class="progress-grid">
+
+                <div class="progress-card">
+
+                    <div class="progress-top">
+
+                        <span>
+                            React
+                        </span>
+
+                        <strong>
+                            68%
+                        </strong>
+
+                    </div>
+
+                    <div class="progress-bar">
+                        <span style="width:68%"></span>
+                    </div>
+
+                    <small>
+                        +8% from this session
+                    </small>
+
+                </div>
+
+
+                <div class="progress-card">
+
+                    <div class="progress-top">
+
+                        <span>
+                            Teaching
+                        </span>
+
+                        <strong>
+                            82%
+                        </strong>
+
+                    </div>
+
+                    <div class="progress-bar">
+                        <span style="width:82%"></span>
+                    </div>
+
+                    <small>
+                        You're becoming a strong contributor
+                    </small>
+
+                </div>
+
+
+                <div class="xp-card">
+
+                    <div class="xp-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <div>
+
+                        <small>
+                            SESSION REWARD
+                        </small>
+
+                        <strong>
+                            +120 XP
+                        </strong>
+
+                        <span>
+                            380 XP to next level
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= NEXT ACTION ================= -->
+
+        <section class="next-section">
+
+            <div class="next-card">
+
+                <div class="next-icon">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+
+                <div class="next-content">
+
+                    <span>
+                        YOUR NEXT MOVE
+                    </span>
+
+                    <h2>
+                        Keep the momentum going.
+                    </h2>
+
+                    <p>
+                        Based on this session, we found a few
+                        things that could help you improve faster.
+                    </p>
+
+                </div>
+
+                <div class="next-actions">
+
+                    <a
+                        href="find-match.html"
+                        class="primary-action"
+                    >
+                        Find another match
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a
+                        href="challenges.html"
+                        class="secondary-action"
+                    >
+                        Try a challenge
+                        <i class="fa-solid fa-bolt"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<!-- ================= XP POPUP ================= -->
+
+<div class="xp-popup" id="xpPopup">
+
+    <div class="xp-popup-icon">
+        <i class="fa-solid fa-bolt"></i>
+    </div>
+
+    <div>
+
+        <strong>
+            +120 XP earned!
+        </strong>
+
+        <span>
+            Keep building your streak 🔥
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="session-complete.js"></script>
+
+</body>
+</html>
+```
+

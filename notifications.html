@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notifications | SkillSwap</title>
+
+    <link rel="stylesheet" href="notifications.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="notification-app">
+
+    <!-- HEADER -->
+
+    <header class="topbar">
+
+        <a href="dashboard.html" class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <span>
+                Skill<span>Swap</span>
+            </span>
+
+        </a>
+
+        <div class="top-actions">
+
+            <a href="dashboard.html" class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                Dashboard
+            </a>
+
+            <div class="profile-mini">
+                <div class="mini-avatar">M</div>
+                <span>Manasa</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main class="notification-main">
+
+        <!-- PAGE INTRO -->
+
+        <section class="page-intro">
+
+            <div>
+
+                <div class="eyebrow">
+                    <i class="fa-regular fa-bell"></i>
+                    ACTIVITY CENTER
+                </div>
+
+                <h1>
+                    Notifications
+                    <span id="headerUnreadCount">0</span>
+                </h1>
+
+                <p>
+                    Stay updated with your matches, messages,
+                    sessions and SkillSwap activity.
+                </p>
+
+            </div>
+
+            <button
+                class="mark-all-btn"
+                id="markAllBtn"
+            >
+                <i class="fa-solid fa-check-double"></i>
+                Mark all as read
+            </button>
+
+        </section>
+
+
+        <!-- STATS -->
+
+        <section class="notification-stats">
+
+            <div class="stat-card">
+
+                <div class="stat-icon unread">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                    <span>Unread</span>
+                    <strong id="unreadStat">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon matches">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div>
+                    <span>New Matches</span>
+                    <strong id="matchStat">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon sessions">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div>
+                    <span>Sessions</span>
+                    <strong id="sessionStat">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon activity">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div>
+                    <span>Activity</span>
+                    <strong id="activityStat">0</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOOLBAR -->
+
+        <section class="notification-toolbar">
+
+            <div class="search-wrapper">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="notificationSearch"
+                    placeholder="Search notifications..."
+                >
+
+                <button
+                    id="clearSearch"
+                    class="clear-search"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <button
+                    class="filter active"
+                    data-filter="all"
+                >
+                    All
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="unread"
+                >
+                    Unread
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="match"
+                >
+                    Matches
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="message"
+                >
+                    Messages
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="session"
+                >
+                    Sessions
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="challenge"
+                >
+                    Challenges
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="mentor"
+                >
+                    Mentors
+                </button>
+
+            </div>
+
+
+            <button
+                class="clear-all-btn"
+                id="clearAllBtn"
+            >
+                <i class="fa-solid fa-trash-can"></i>
+                Clear all
+            </button>
+
+        </section>
+
+
+        <!-- NOTIFICATION LIST -->
+
+        <section
+            class="notifications-container"
+            id="notificationList"
+        >
+
+
+            <!-- MATCH -->
+
+            <article
+                class="notification unread"
+                data-id="n1"
+                data-type="match"
+                data-read="false"
+                data-link="find-match.html"
+            >
+
+                <div class="notification-icon match-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            New skill match found
+                        </strong>
+
+                        <time>
+                            5 min ago
+                        </time>
+
+                    </div>
+
+                    <p>
+                        Ashok matches your learning goal.
+                        You can learn <b>React</b> from him
+                        while sharing your <b>Python</b> skills.
+                    </p>
+
+                    <div class="notification-tags">
+                        <span>94% Match</span>
+                        <span>React ↔ Python</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as read"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+                <span class="unread-dot"></span>
+
+            </article>
+
+
+            <!-- MESSAGE -->
+
+            <article
+                class="notification unread"
+                data-id="n2"
+                data-type="message"
+                data-read="false"
+                data-link="messages.html"
+            >
+
+                <div class="notification-icon message-icon">
+                    <i class="fa-solid fa-message"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            New message from Gowri
+                        </strong>
+
+                        <time>
+                            18 min ago
+                        </time>
+
+                    </div>
+
+                    <p>
+                        "I can help you with Python DSA.
+                        Let me know when you're free."
+                    </p>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as read"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+                <span class="unread-dot"></span>
+
+            </article>
+
+
+            <!-- SESSION -->
+
+            <article
+                class="notification unread"
+                data-id="n3"
+                data-type="session"
+                data-read="false"
+                data-link="skill-session.html"
+            >
+
+                <div class="notification-icon session-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            Session reminder
+                        </strong>
+
+                        <time>
+                            1 hour ago
+                        </time>
+
+                    </div>
+
+                    <p>
+                        Your React ↔ Python exchange with
+                        Ashok is coming up. Get ready!
+                    </p>
+
+                    <div class="notification-tags">
+                        <span>Skill Session</span>
+                        <span>Reminder</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as read"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+                <span class="unread-dot"></span>
+
+            </article>
+
+
+            <!-- CHALLENGE -->
+
+            <article
+                class="notification"
+                data-id="n4"
+                data-type="challenge"
+                data-read="true"
+                data-link="challenges.html"
+            >
+
+                <div class="notification-icon challenge-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            Daily challenge completed
+                        </strong>
+
+                        <time>
+                            3 hours ago
+                        </time>
+
+                    </div>
+
+                    <p>
+                        You completed today's logical challenge
+                        and earned <b>+40 XP</b>.
+                    </p>
+
+                    <div class="notification-tags">
+                        <span>+40 XP</span>
+                        <span>Rank updated</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as unread"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+            </article>
+
+
+            <!-- MENTOR -->
+
+            <article
+                class="notification"
+                data-id="n5"
+                data-type="mentor"
+                data-read="true"
+                data-link="free-mentors.html"
+            >
+
+                <div class="notification-icon mentor-icon">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            Mentor availability updated
+                        </strong>
+
+                        <time>
+                            Yesterday
+                        </time>
+
+                    </div>
+
+                    <p>
+                        Satya is now available for a free
+                        JavaScript mentoring session.
+                    </p>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as unread"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+            </article>
+
+
+            <!-- SESSION COMPLETE -->
+
+            <article
+                class="notification"
+                data-id="n6"
+                data-type="session"
+                data-read="true"
+                data-link="session-complete.html"
+            >
+
+                <div class="notification-icon success-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <strong>
+                            Session completed successfully
+                        </strong>
+
+                        <time>
+                            Yesterday
+                        </time>
+
+                    </div>
+
+                    <p>
+                        Your React ↔ Python exchange with Ashok
+                        has been completed.
+                    </p>
+
+                    <div class="notification-tags">
+                        <span>Session Complete</span>
+                        <span>Rating pending</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="read-btn"
+                    title="Mark as unread"
+                >
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- EMPTY STATE -->
+
+        <section
+            class="empty-state"
+            id="emptyState"
+        >
+
+            <div class="empty-icon">
+                <i class="fa-regular fa-bell-slash"></i>
+            </div>
+
+            <h2>
+                You're all caught up
+            </h2>
+
+            <p>
+                No notifications match your current filter.
+            </p>
+
+            <button id="resetNotifications">
+                Show all notifications
+            </button>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+        <strong id="toastTitle">
+            Done
+        </strong>
+
+        <p id="toastMessage">
+            Action completed.
+        </p>
+    </div>
+
+</div>
+
+
+<script src="notifications.js"></script>
+
+</body>
+</html>
+
+

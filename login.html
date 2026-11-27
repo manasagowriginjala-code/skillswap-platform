@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | SkillSwap</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="brand" onclick="goHome()">
+        <div class="brand-logo">
+            <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+
+        <span>Skill<span>Swap</span></span>
+    </div>
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="login.html" class="active">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login
+        </a>
+
+        <a href="register.html" class="join-btn">
+            Join SkillSwap
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="login-container">
+
+
+    <!-- ================= LEFT SIDE ================= -->
+
+    <section class="welcome-section">
+
+        <div class="welcome-content">
+
+            <div class="mini-badge">
+                <span class="pulse-dot"></span>
+                Your learning journey starts here
+            </div>
+
+            <h1>
+                Learn.
+                <span>Share.</span>
+                Grow.
+            </h1>
+
+            <p class="welcome-text">
+                Connect with people, exchange skills,
+                discover mentors and grow together with
+                the SkillSwap community.
+            </p>
+
+
+            <!-- FEATURE CARDS -->
+
+            <div class="feature-list">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon exchange">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+
+                    <div>
+                        <h3>Skill Exchange</h3>
+                        <p>Teach what you know. Learn what you want.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon mentor">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+
+                    <div>
+                        <h3>Free Mentorship</h3>
+                        <p>No skill yet? Learn from our mentors.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon challenge">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+
+                    <div>
+                        <h3>Daily Challenges</h3>
+                        <p>Play, practice, score and climb the ranks.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUOTE -->
+
+            <div class="quote-box">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <p>
+                    “You don't need a skill to join.
+                    You just need the willingness to learn.”
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FLOATING SKILL NODES ================= -->
+
+        <div class="skill-orbit">
+
+            <div class="orbit-ring ring-one"></div>
+            <div class="orbit-ring ring-two"></div>
+
+            <div class="orbit-center">
+                <i class="fa-solid fa-people-arrows"></i>
+            </div>
+
+            <div class="skill-node node-one">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <div class="skill-node node-two">
+                <i class="fa-solid fa-palette"></i>
+            </div>
+
+            <div class="skill-node node-three">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div class="skill-node node-four">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOGIN CARD ================= -->
+
+    <section class="login-section">
+
+        <div class="login-card">
+
+            <div class="card-top">
+
+                <div class="login-icon">
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </div>
+
+                <div>
+                    <h2>Welcome back 👋</h2>
+
+                    <p>
+                        Continue your SkillSwap journey.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- ERROR MESSAGE -->
+
+            <div id="formMessage" class="form-message"></div>
+
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm" novalidate>
+
+
+                <!-- EMAIL -->
+
+                <div class="input-group">
+
+                    <label for="email">
+                        Email address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                        >
+
+                    </div>
+
+                    <small class="error-text" id="emailError"></small>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="input-group">
+
+                    <div class="label-row">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <a href="#" id="forgotPassword">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="togglePassword"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small class="error-text" id="passwordError"></small>
+
+                </div>
+
+
+                <!-- REMEMBER -->
+
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input
+                            type="checkbox"
+                            id="remember"
+                        >
+
+                        <span class="custom-checkbox"></span>
+
+                        <span>Remember me</span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="login-button"
+                    id="loginButton"
+                >
+
+                    <span class="button-text">
+                        Login to SkillSwap
+                    </span>
+
+                    <span class="button-loader">
+                        <i class="fa-solid fa-circle-notch fa-spin"></i>
+                    </span>
+
+                    <i class="fa-solid fa-arrow-right button-arrow"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- DIVIDER -->
+
+            <div class="divider">
+                <span>or continue your journey</span>
+            </div>
+
+
+            <!-- JOURNEY OPTIONS -->
+
+            <div class="journey-title">
+
+                <h3>What are you here for?</h3>
+
+                <p>
+                    Choose your path. You can change it anytime.
+                </p>
+
+            </div>
+
+
+            <div class="journey-options">
+
+
+                <button
+                    type="button"
+                    class="journey-card"
+                    data-journey="exchange"
+                >
+
+                    <div class="journey-icon">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+
+                    <div class="journey-info">
+                        <strong>Exchange a Skill</strong>
+
+                        <span>
+                            I have a skill to share
+                        </span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right journey-arrow"></i>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="journey-card"
+                    data-journey="learn"
+                >
+
+                    <div class="journey-icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+
+                    <div class="journey-info">
+                        <strong>Learn a Skill</strong>
+
+                        <span>
+                            I want to learn something new
+                        </span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right journey-arrow"></i>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="journey-card"
+                    data-journey="challenge"
+                >
+
+                    <div class="journey-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <div class="journey-info">
+                        <strong>Explore & Challenge</strong>
+
+                        <span>
+                            I want to practice & compete
+                        </span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right journey-arrow"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- REGISTER -->
+
+            <div class="register-prompt">
+
+                <span>New to SkillSwap?</span>
+
+                <a href="register.html">
+                    Create a free account
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast" class="toast">
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+        <strong>Welcome back!</strong>
+        <p id="toastText">Login successful.</p>
+    </div>
+
+</div>
+
+
+<script src="login.js"></script>
+
+</body>
+</html>

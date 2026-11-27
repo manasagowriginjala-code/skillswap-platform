@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Community | SkillSwap</title>
+
+    <meta
+        name="description"
+        content="SkillSwap Community — learn, connect, compete and grow together."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="community.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="page-background">
+
+    <div class="bg-orb orb-purple"></div>
+
+    <div class="bg-orb orb-blue"></div>
+
+    <div class="bg-orb orb-green"></div>
+
+    <div class="bg-grid"></div>
+
+</div>
+
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="community-navbar">
+
+    <a href="index.html" class="brand">
+
+        <div class="brand-logo">
+
+            <span>↗</span>
+            <span>↙</span>
+
+        </div>
+
+        <div class="brand-name">
+            Skill<span>Swap</span>
+        </div>
+
+    </a>
+
+
+    <nav class="desktop-nav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="explore.html">
+            Explore
+        </a>
+
+        <a href="how-it-works.html">
+            How It Works
+        </a>
+
+        <a
+            href="community.html"
+            class="active"
+        >
+            Community
+        </a>
+
+        <a href="profile.html">
+            Profile
+        </a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <button
+            class="nav-login"
+            onclick="location.href='login.html'"
+        >
+            Login
+        </button>
+
+        <button
+            class="nav-join"
+            onclick="location.href='register.html'"
+        >
+            Join SkillSwap
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+
+    <button
+        class="mobile-toggle"
+        id="mobileToggle"
+    >
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+</header>
+
+
+
+<!-- =====================================================
+     MOBILE NAV
+===================================================== -->
+
+<div
+    class="mobile-menu"
+    id="mobileMenu"
+>
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <a href="explore.html">
+        Explore
+    </a>
+
+    <a href="how-it-works.html">
+        How It Works
+    </a>
+
+    <a href="community.html">
+        Community
+    </a>
+
+    <a href="profile.html">
+        Profile
+    </a>
+
+    <button onclick="location.href='register.html'">
+        Join SkillSwap
+    </button>
+
+</div>
+
+
+
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="community-hero">
+
+    <div class="hero-copy">
+
+        <div class="live-badge">
+
+            <span class="live-dot"></span>
+
+            COMMUNITY IS LIVE
+
+            <span class="live-count">
+                128 online
+            </span>
+
+        </div>
+
+
+        <h1>
+
+            Learn together.
+
+            <span>
+                Grow together.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Welcome to the SkillSwap community —
+            a place where learners, mentors and curious
+            minds connect, practice, compete and exchange
+            knowledge.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <button
+                class="primary-btn"
+                id="exploreCommunityBtn"
+            >
+
+                <i class="fa-solid fa-compass"></i>
+
+                Explore Community
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <button
+                class="secondary-btn"
+                id="challengeBtn"
+            >
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Today's Challenge
+
+            </button>
+
+        </div>
+
+
+        <div class="community-proof">
+
+            <div class="proof-item">
+
+                <strong data-target="500">
+                    0
+                </strong>
+
+                <span>
+                    Learners
+                </span>
+
+            </div>
+
+
+            <div class="proof-line"></div>
+
+
+            <div class="proof-item">
+
+                <strong data-target="1000">
+                    0
+                </strong>
+
+                <span>
+                    Skills shared
+                </span>
+
+            </div>
+
+
+            <div class="proof-line"></div>
+
+
+            <div class="proof-item">
+
+                <strong data-target="300">
+                    0
+                </strong>
+
+                <span>
+                    Skill swaps
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+<!-- =====================================================
+     LIVE COMMUNITY VISUAL
+===================================================== -->
+
+    <div class="community-network">
+
+        <div class="network-glow"></div>
+
+        <div class="network-ring ring-a"></div>
+        <div class="network-ring ring-b"></div>
+        <div class="network-ring ring-c"></div>
+
+
+        <div class="network-line line-a"></div>
+        <div class="network-line line-b"></div>
+        <div class="network-line line-c"></div>
+        <div class="network-line line-d"></div>
+
+
+        <div class="network-node node-a">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="network-node node-b">
+            <i class="fa-solid fa-palette"></i>
+        </div>
+
+        <div class="network-node node-c">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+
+        <div class="network-node node-d">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+
+
+        <div class="network-core">
+
+            <div class="core-symbol">
+                ⇄
+            </div>
+
+            <strong>
+                SKILLSWAP
+            </strong>
+
+            <span>
+                COMMUNITY
+            </span>
+
+        </div>
+
+
+        <div class="floating-status status-one">
+
+            <span class="status-icon green">
+                <i class="fa-solid fa-circle-check"></i>
+            </span>
+
+            <div>
+
+                <strong>
+                    Match found
+                </strong>
+
+                <span>
+                    Just now
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="floating-status status-two">
+
+            <span class="status-icon purple">
+                <i class="fa-solid fa-fire"></i>
+            </span>
+
+            <div>
+
+                <strong>
+                    Daily streak
+                </strong>
+
+                <span>
+                    +20 points
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     LIVE ACTIVITY
+===================================================== -->
+
+<section class="activity-section">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-label">
+                LIVE ACTIVITY
+            </span>
+
+            <h2>
+                What's happening
+                <span>right now?</span>
+            </h2>
+
+        </div>
+
+
+        <div class="activity-live">
+
+            <span></span>
+
+            Live updates
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="activity-feed"
+        id="activityFeed"
+    >
+
+        <article class="activity-card">
+
+            <div class="activity-icon exchange-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <div class="activity-content">
+
+                <strong>
+                    Skill exchange happening
+                </strong>
+
+                <p>
+                    Someone is exchanging knowledge
+                    through SkillSwap.
+                </p>
+
+                <small>
+                    <i class="fa-regular fa-clock"></i>
+                    just now
+                </small>
+
+            </div>
+
+            <span class="activity-status">
+                LIVE
+            </span>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <div class="activity-icon challenge-icon">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="activity-content">
+
+                <strong>
+                    Daily challenge is active
+                </strong>
+
+                <p>
+                    Complete today's challenge
+                    and earn community points.
+                </p>
+
+                <small>
+                    <i class="fa-regular fa-clock"></i>
+                    2 min ago
+                </small>
+
+            </div>
+
+            <span class="activity-status hot">
+                HOT
+            </span>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <div class="activity-icon mentor-icon">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+
+            <div class="activity-content">
+
+                <strong>
+                    Mentor session available
+                </strong>
+
+                <p>
+                    Free guidance is available
+                    for consistent beginners.
+                </p>
+
+                <small>
+                    <i class="fa-regular fa-clock"></i>
+                    5 min ago
+                </small>
+
+            </div>
+
+            <span class="activity-status mentor-status">
+                OPEN
+            </span>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     COMMUNITY DISCOVERY
+===================================================== -->
+
+<section class="discovery-section">
+
+    <div class="section-heading centered">
+
+        <span class="section-label">
+            DISCOVER
+        </span>
+
+        <h2>
+
+            Find your place
+            <span>in the community.</span>
+
+        </h2>
+
+        <p>
+            Whether you want to teach, learn or compete,
+            there is a path for you.
+        </p>
+
+    </div>
+
+
+    <div class="discovery-grid">
+
+
+        <article class="discovery-card exchange-card">
+
+            <div class="discovery-top">
+
+                <div class="discovery-icon">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                </div>
+
+                <span>
+                    FOR SKILL HOLDERS
+                </span>
+
+            </div>
+
+
+            <h3>
+                Exchange what
+                you already know.
+            </h3>
+
+
+            <p>
+                Share your knowledge and discover
+                people who can teach you something
+                valuable in return.
+            </p>
+
+
+            <button
+                onclick="location.href='explore.html'"
+            >
+
+                Find Skill Matches
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </article>
+
+
+
+        <article class="discovery-card beginner-card">
+
+            <div class="discovery-top">
+
+                <div class="discovery-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <span>
+                    COMPLETE BEGINNER
+                </span>
+
+            </div>
+
+
+            <h3>
+                Starting from
+                absolutely zero?
+            </h3>
+
+
+            <p>
+                Build consistency through challenges
+                and unlock opportunities to learn from
+                mentors.
+            </p>
+
+
+            <button
+                onclick="location.href='explore.html'"
+            >
+
+                Start Learning
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </article>
+
+
+
+        <article class="discovery-card challenge-discovery">
+
+            <div class="discovery-top">
+
+                <div class="discovery-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <span>
+                    COMPETE & GROW
+                </span>
+
+            </div>
+
+
+            <h3>
+                Turn consistency
+                into progress.
+            </h3>
+
+
+            <p>
+                Play logical games, join contests,
+                earn points and climb the community
+                leaderboard.
+            </p>
+
+
+            <button id="discoverChallenges">
+
+                Explore Challenges
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURED PEOPLE
+===================================================== -->
+
+<section class="people-section">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-label">
+                COMMUNITY MEMBERS
+            </span>
+
+            <h2>
+                People who
+                <span>share knowledge.</span>
+            </h2>
+
+        </div>
+
+
+        <button
+            class="view-all-btn"
+            onclick="location.href='explore.html'"
+        >
+
+            Explore skills
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+
+    <div class="people-grid">
+
+
+        <!-- ASHOK -->
+
+        <article class="person-card">
+
+            <div class="person-cover">
+
+                <span class="online-badge">
+                    <i></i>
+                    Online
+                </span>
+
+                <div class="person-avatar ash-avatar">
+                    A
+                </div>
+
+            </div>
+
+
+            <div class="person-body">
+
+                <div class="person-name-row">
+
+                    <div>
+
+                        <h3>
+                            Ashok
+                        </h3>
+
+                        <span>
+                            Full Stack Developer
+                        </span>
+
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.9
+                    </div>
+
+                </div>
+
+
+                <div class="person-skill">
+
+                    <small>
+                        TEACHES
+                    </small>
+
+                    <strong>
+                        Full Stack Development
+                    </strong>
+
+                </div>
+
+
+                <div class="tags">
+
+                    <span>
+                        React
+                    </span>
+
+                    <span>
+                        Node.js
+                    </span>
+
+                    <span>
+                        JavaScript
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="connect-btn"
+                    data-person="Ashok"
+                >
+
+                    Connect
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- MANASA -->
+
+        <article class="person-card">
+
+            <div class="person-cover">
+
+                <span class="online-badge">
+                    <i></i>
+                    Online
+                </span>
+
+                <div class="person-avatar manasa-avatar">
+                    M
+                </div>
+
+            </div>
+
+
+            <div class="person-body">
+
+                <div class="person-name-row">
+
+                    <div>
+
+                        <h3>
+                            Manasa
+                        </h3>
+
+                        <span>
+                            Frontend Developer
+                        </span>
+
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.9
+                    </div>
+
+                </div>
+
+
+                <div class="person-skill">
+
+                    <small>
+                        TEACHES
+                    </small>
+
+                    <strong>
+                        UI & JavaScript
+                    </strong>
+
+                </div>
+
+
+                <div class="tags">
+
+                    <span>
+                        UI/UX
+                    </span>
+
+                    <span>
+                        JavaScript
+                    </span>
+
+                    <span>
+                        CSS
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="connect-btn"
+                    data-person="Manasa"
+                >
+
+                    Connect
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- GOWRI -->
+
+        <article class="person-card">
+
+            <div class="person-cover">
+
+                <span class="online-badge">
+                    <i></i>
+                    Online
+                </span>
+
+                <div class="person-avatar gowri-avatar">
+                    G
+                </div>
+
+            </div>
+
+
+            <div class="person-body">
+
+                <div class="person-name-row">
+
+                    <div>
+
+                        <h3>
+                            Gowri
+                        </h3>
+
+                        <span>
+                            Python Developer
+                        </span>
+
+                    </div>
+
+                    <div class="rating">
+                        ★ 4.9
+                    </div>
+
+                </div>
+
+
+                <div class="person-skill">
+
+                    <small>
+                        TEACHES
+                    </small>
+
+                    <strong>
+                        Python & DSA
+                    </strong>
+
+                </div>
+
+
+                <div class="tags">
+
+                    <span>
+                        Python
+                    </span>
+
+                    <span>
+                        DSA
+                    </span>
+
+                    <span>
+                        Problem Solving
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="connect-btn"
+                    data-person="Gowri"
+                >
+
+                    Connect
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     DAILY CHALLENGE
+===================================================== -->
+
+<section
+    class="challenge-section"
+    id="challenge"
+>
+
+    <div class="challenge-glow"></div>
+
+
+    <div class="challenge-copy">
+
+        <span class="section-label">
+            ⚡ DAILY COMMUNITY CHALLENGE
+        </span>
+
+        <h2>
+
+            Don't have a skill yet?
+
+            <span>
+                Start here.
+            </span>
+
+        </h2>
+
+        <p>
+
+            Practice small problems every day,
+            build your consistency score and
+            gradually unlock more opportunities
+            inside SkillSwap.
+
+        </p>
+
+
+        <div class="challenge-meta">
+
+            <div>
+
+                <i class="fa-solid fa-clock"></i>
+
+                <span>
+                    10 min
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <i class="fa-solid fa-star"></i>
+
+                <span>
+                    +20 points
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <i class="fa-solid fa-signal"></i>
+
+                <span>
+                    Beginner
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="challenge-start"
+            id="startChallenge"
+            onclick="window.location.href='challenges.html'" >
+
+            Start Today's Challenge
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+
+    <div class="challenge-visual">
+
+        <div class="challenge-window">
+
+            <div class="window-top">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <strong>
+                    DAILY CHALLENGE
+                </strong>
+
+            </div>
+
+
+            <div class="question">
+
+                <small>
+                    LOGIC · #024
+                </small>
+
+                <h3>
+                    Ready to test your thinking?
+                </h3>
+
+                <p>
+                    Complete the challenge and
+                    earn points for today's ranking.
+                </p>
+
+            </div>
+
+
+            <div class="progress">
+
+                <span>
+                    Progress
+                </span>
+
+                <strong>
+                    0%
+                </strong>
+
+            </div>
+
+
+            <div class="progress-bar">
+
+                <div></div>
+
+            </div>
+
+
+            <button>
+                Begin Challenge
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     LEADERBOARD
+===================================================== -->
+
+<section class="leaderboard-section">
+
+    <div class="section-heading centered">
+
+        <span class="section-label">
+            COMMUNITY ENERGY
+        </span>
+
+        <h2>
+            Consistency gets
+            <span>noticed.</span>
+        </h2>
+
+        <p>
+            Your journey matters — every challenge,
+            contribution and learning session counts.
+        </p>
+
+    </div>
+
+
+    <div class="leaderboard-card">
+
+        <div class="leaderboard-head">
+
+            <span>
+                RANK
+            </span>
+
+            <span>
+                COMMUNITY MEMBER
+            </span>
+
+            <span>
+                POINTS
+            </span>
+
+            <span>
+                STREAK
+            </span>
+
+        </div>
+
+
+        <div class="leader-row">
+
+            <div class="rank first">
+                01
+            </div>
+
+            <div class="leader-person">
+
+                <div class="mini-avatar ash-avatar">
+                    A
+                </div>
+
+                <div>
+
+                    <strong>
+                        Ashok
+                    </strong>
+
+                    <span>
+                        Skill contributor
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong class="points">
+                2,480
+            </strong>
+
+            <span class="streak">
+                🔥 18 days
+            </span>
+
+        </div>
+
+
+        <div class="leader-row">
+
+            <div class="rank second">
+                02
+            </div>
+
+            <div class="leader-person">
+
+                <div class="mini-avatar manasa-avatar">
+                    M
+                </div>
+
+                <div>
+
+                    <strong>
+                        Manasa
+                    </strong>
+
+                    <span>
+                        Challenge player
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong class="points">
+                2,210
+            </strong>
+
+            <span class="streak">
+                🔥 14 days
+            </span>
+
+        </div>
+
+
+        <div class="leader-row">
+
+            <div class="rank third">
+                03
+            </div>
+
+            <div class="leader-person">
+
+                <div class="mini-avatar gowri-avatar">
+                    G
+                </div>
+
+                <div>
+
+                    <strong>
+                        Gowri
+                    </strong>
+
+                    <span>
+                        Mentor contributor
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong class="points">
+                1,980
+            </strong>
+
+            <span class="streak">
+                🔥 11 days
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="leader-message">
+
+        <i class="fa-solid fa-sparkles"></i>
+
+        <span>
+            You don't need to be the best.
+            <strong>You just need to keep showing up.</strong>
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FINAL CTA
+===================================================== -->
+
+<section class="community-cta">
+
+    <div class="cta-inner">
+
+        <div class="cta-icon">
+            ⇄
+        </div>
+
+        <span class="section-label">
+            YOUR COMMUNITY IS WAITING
+        </span>
+
+        <h2>
+            Learn something.
+            <span>Share something.</span>
+            Become something more.
+        </h2>
+
+        <p>
+            Start with one skill, one challenge
+            or simply one curious question.
+        </p>
+
+
+        <div class="cta-buttons">
+
+            <button
+                class="primary-btn"
+                onclick="location.href='register.html'"
+            >
+
+                Join SkillSwap
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <button
+                class="secondary-btn"
+                onclick="location.href='explore.html'"
+            >
+
+                Explore Skills
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+
+        <strong id="toastTitle">
+            Connected
+        </strong>
+
+        <span id="toastMessage">
+            Your action was successful.
+        </span>
+
+    </div>
+
+</div>
+
+
+
+<script src="community.js"></script>
+
+</body>
+
+</html>

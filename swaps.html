@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Swaps | SkillSwap</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="swaps.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <div>
+                <strong>Skill<span>Swap</span></strong>
+                <small>Knowledge Network</small>
+            </div>
+
+        </div>
+
+
+        <div class="profile-mini">
+
+            <div class="avatar">
+                M
+                <span></span>
+            </div>
+
+            <div>
+                <strong>Manasa</strong>
+                <small>Explorer</small>
+            </div>
+
+            <button id="notificationBtn">
+                <i class="fa-regular fa-bell"></i>
+            </button>
+
+        </div>
+
+
+        <nav>
+
+            <span class="nav-label">WORKSPACE</span>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-grid-2"></i>
+                Dashboard
+            </a>
+
+            <a href="find-match.html">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Find My Match
+                <b>AI</b>
+            </a>
+
+            <a href="explore.html">
+                <i class="fa-solid fa-compass"></i>
+                Explore Skills
+            </a>
+
+            <a href="free-mentors.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                Free Mentors
+            </a>
+
+            <a href="challenges.html">
+                <i class="fa-solid fa-trophy"></i>
+                Challenges
+            </a>
+
+
+            <span class="nav-label second">
+                CONNECT
+            </span>
+
+            <a href="messages.html">
+                <i class="fa-regular fa-comments"></i>
+                Messages
+                <strong class="count">3</strong>
+            </a>
+
+            <a href="swaps.html" class="active">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                My Swaps
+            </a>
+
+
+            <span class="nav-label second">
+                ACCOUNT
+            </span>
+
+            <a href="profile.html">
+                <i class="fa-regular fa-user"></i>
+                My Profile
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-sliders"></i>
+                Settings
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="profile-tip">
+
+                <i class="fa-solid fa-sparkles"></i>
+
+                <strong>
+                    Improve your matches
+                </strong>
+
+                <p>
+                    Complete your profile to discover better skill partners.
+                </p>
+
+                <button onclick="location.href='profile.html'">
+                    Complete Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+            <button class="logout" onclick="logout()">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div>
+
+                <div class="breadcrumb">
+                    Workspace
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong>My Swaps</strong>
+                </div>
+
+            </div>
+
+
+            <div class="top-actions">
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button id="notificationTop">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div
+                    class="user-mini"
+                    onclick="location.href='profile.html'"
+                >
+
+                    <div class="user-avatar">
+                        M
+                    </div>
+
+                    <div>
+                        <strong>Manasa</strong>
+                        <small>Explorer</small>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- CONTENT -->
+
+        <div class="container">
+
+
+            <!-- HERO -->
+
+            <section class="hero">
+
+                <div>
+
+                    <span class="eyebrow">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                        YOUR SKILL EXCHANGES
+                    </span>
+
+                    <h1>
+                        My Swaps
+                    </h1>
+
+                    <p>
+                        Manage your skill exchanges, track progress,
+                        and continue learning together.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="find-btn"
+                    onclick="location.href='find-match.html'"
+                >
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Find New Match
+                </button>
+
+            </section>
+
+
+
+            <!-- ================= STATS ================= -->
+
+            <section class="stats">
+
+                <article class="stat">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+
+                    <div>
+                        <strong>4</strong>
+                        <span>Active Swaps</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <strong>2</strong>
+                        <span>Pending Requests</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <strong>8</strong>
+                        <span>Completed</span>
+                    </div>
+
+                </article>
+
+
+                <article class="stat">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div>
+                        <strong>4.9</strong>
+                        <span>Average Rating</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- ================= TABS ================= -->
+
+            <div class="swap-tabs">
+
+                <button
+                    class="tab active"
+                    data-tab="active"
+                >
+                    <i class="fa-solid fa-bolt"></i>
+                    Active
+                    <span>4</span>
+                </button>
+
+
+                <button
+                    class="tab"
+                    data-tab="received"
+                >
+                    <i class="fa-solid fa-inbox"></i>
+                    Requests Received
+                    <span>2</span>
+                </button>
+
+
+                <button
+                    class="tab"
+                    data-tab="sent"
+                >
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Sent
+                </button>
+
+
+                <button
+                    class="tab"
+                    data-tab="completed"
+                >
+                    <i class="fa-solid fa-circle-check"></i>
+                    Completed
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= TOOLBAR ================= -->
+
+            <div class="toolbar">
+
+                <div class="search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="swapSearch"
+                        placeholder="Search swaps or skills..."
+                    >
+
+                </div>
+
+
+                <select id="skillFilter">
+
+                    <option value="all">
+                        All skills
+                    </option>
+
+                    <option value="react">
+                        React
+                    </option>
+
+                    <option value="python">
+                        Python
+                    </option>
+
+                    <option value="javascript">
+                        JavaScript
+                    </option>
+
+                    <option value="dsa">
+                        DSA
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- ================= SWAP LIST ================= -->
+
+            <section id="swapList" class="swap-list">
+
+
+
+                <!-- ================= ACTIVE SWAP ================= -->
+
+                <article
+                    class="swap-card"
+                    data-type="active"
+                    data-name="Ashok"
+                    data-skills="react python"
+                >
+
+                    <div class="card-top">
+
+                        <div class="person">
+
+                            <div class="person-avatar purple-avatar">
+                                A
+                                <span></span>
+                            </div>
+
+                            <div>
+
+                                <div class="person-name">
+
+                                    <h3>Ashok</h3>
+
+                                    <span class="verified">
+                                        <i class="fa-solid fa-check"></i>
+                                        Verified
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Full Stack Developer
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="status active-status">
+                            <i class="fa-solid fa-circle"></i>
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="swap-exchange">
+
+                        <div class="skill teach">
+
+                            <small>
+                                YOU TEACH
+                            </small>
+
+                            <strong>
+                                Python
+                            </strong>
+
+                            <span>
+                                <i class="fa-brands fa-python"></i>
+                                Fundamentals
+                            </span>
+
+                        </div>
+
+
+                        <div class="swap-arrow">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+
+
+                        <div class="skill learn">
+
+                            <small>
+                                YOU LEARN
+                            </small>
+
+                            <strong>
+                                React
+                            </strong>
+
+                            <span>
+                                <i class="fa-brands fa-react"></i>
+                                Components & Props
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-section">
+
+                        <div class="progress-heading">
+
+                            <span>
+                                Swap progress
+                            </span>
+
+                            <strong>
+                                65%
+                            </strong>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:65%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="next-session">
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <div>
+                                <small>NEXT SESSION</small>
+                                <strong>Tomorrow · 6:30 PM</strong>
+                            </div>
+
+                        </div>
+
+                        <span class="session-ready">
+                            Ready
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-actions">
+
+                        <button
+                            class="secondary"
+                            onclick="openSwap('Ashok')"
+                        >
+                            View Swap
+                        </button>
+
+                        <button
+                            class="message-btn"
+                            onclick="openChat('Ashok')"
+                        >
+                            <i class="fa-regular fa-comment"></i>
+                            Message
+                        </button>
+
+                        <button
+                            class="start-btn"
+                            onclick="startSession('Ashok')"
+                        >
+                            Start Session
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ================= ACTIVE SWAP 2 ================= -->
+
+                <article
+                    class="swap-card"
+                    data-type="active"
+                    data-name="Gowri"
+                    data-skills="python javascript"
+                >
+
+                    <div class="card-top">
+
+                        <div class="person">
+
+                            <div class="person-avatar green-avatar">
+                                G
+                                <span></span>
+                            </div>
+
+                            <div>
+
+                                <div class="person-name">
+
+                                    <h3>Gowri</h3>
+
+                                    <span class="verified">
+                                        <i class="fa-solid fa-check"></i>
+                                        Verified
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Python Developer · DSA Enthusiast
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="status active-status">
+                            <i class="fa-solid fa-circle"></i>
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="swap-exchange">
+
+                        <div class="skill teach">
+
+                            <small>
+                                YOU TEACH
+                            </small>
+
+                            <strong>
+                                JavaScript
+                            </strong>
+
+                            <span>
+                                Frontend Basics
+                            </span>
+
+                        </div>
+
+
+                        <div class="swap-arrow">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+
+
+                        <div class="skill learn">
+
+                            <small>
+                                YOU LEARN
+                            </small>
+
+                            <strong>
+                                Python
+                            </strong>
+
+                            <span>
+                                DSA & Problem Solving
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-section">
+
+                        <div class="progress-heading">
+
+                            <span>
+                                Swap progress
+                            </span>
+
+                            <strong>
+                                35%
+                            </strong>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:35%"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="next-session">
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <div>
+                                <small>NEXT SESSION</small>
+                                <strong>Saturday · 10:00 AM</strong>
+                            </div>
+
+                        </div>
+
+                        <span class="session-ready">
+                            Scheduled
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-actions">
+
+                        <button
+                            class="secondary"
+                            onclick="openSwap('Gowri')"
+                        >
+                            View Swap
+                        </button>
+
+                        <button
+                            class="message-btn"
+                            onclick="openChat('Gowri')"
+                        >
+                            <i class="fa-regular fa-comment"></i>
+                            Message
+                        </button>
+
+                        <button
+                            class="start-btn"
+                            onclick="startSession('Gowri')"
+                        >
+                            Start Session
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ================= RECEIVED ================= -->
+
+                <article
+                    class="swap-card"
+                    data-type="received"
+                    data-name="Santosh"
+                    data-skills="javascript dsa"
+                >
+
+                    <div class="card-top">
+
+                        <div class="person">
+
+                            <div class="person-avatar orange-avatar">
+                                S
+                            </div>
+
+                            <div>
+
+                                <div class="person-name">
+                                    <h3>Santosh</h3>
+                                </div>
+
+                                <p>
+                                    JavaScript Developer
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="status request-status">
+                            <i class="fa-solid fa-clock"></i>
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="request-message">
+
+                        <i class="fa-solid fa-quote-left"></i>
+
+                        <p>
+                            I'd love to exchange JavaScript
+                            knowledge for DSA guidance.
+                        </p>
+
+                    </div>
+
+
+                    <div class="swap-exchange compact">
+
+                        <div class="skill teach">
+
+                            <small>
+                                THEY WANT
+                            </small>
+
+                            <strong>
+                                DSA
+                            </strong>
+
+                        </div>
+
+                        <div class="swap-arrow">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+
+                        <div class="skill learn">
+
+                            <small>
+                                THEY OFFER
+                            </small>
+
+                            <strong>
+                                JavaScript
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="request-actions">
+
+                        <button
+                            class="accept-btn"
+                            onclick="acceptRequest('Santosh')"
+                        >
+                            <i class="fa-solid fa-check"></i>
+                            Accept
+                        </button>
+
+                        <button
+                            class="reject-btn"
+                            onclick="rejectRequest('Santosh')"
+                        >
+                            Decline
+                        </button>
+
+                        <button
+                            class="message-btn"
+                            onclick="openChat('Santosh')"
+                        >
+                            Message
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ================= SENT ================= -->
+
+                <article
+                    class="swap-card"
+                    data-type="sent"
+                    data-name="Kishore"
+                    data-skills="react javascript"
+                >
+
+                    <div class="card-top">
+
+                        <div class="person">
+
+                            <div class="person-avatar blue-avatar">
+                                K
+                            </div>
+
+                            <div>
+
+                                <div class="person-name">
+                                    <h3>Kishore</h3>
+                                </div>
+
+                                <p>
+                                    Frontend Developer
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="status sent-status">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Awaiting response
+                        </span>
+
+                    </div>
+
+
+                    <div class="swap-exchange compact">
+
+                        <div class="skill teach">
+
+                            <small>
+                                YOU OFFER
+                            </small>
+
+                            <strong>
+                                JavaScript
+                            </strong>
+
+                        </div>
+
+                        <div class="swap-arrow">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+
+                        <div class="skill learn">
+
+                            <small>
+                                YOU WANT
+                            </small>
+
+                            <strong>
+                                React
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="sent-footer">
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            Sent 2 hours ago
+                        </span>
+
+                        <button
+                            onclick="cancelRequest('Kishore')"
+                        >
+                            Cancel request
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ================= COMPLETED ================= -->
+
+                <article
+                    class="swap-card"
+                    data-type="completed"
+                    data-name="Satya"
+                    data-skills="dsa python"
+                >
+
+                    <div class="card-top">
+
+                        <div class="person">
+
+                            <div class="person-avatar purple-avatar">
+                                S
+                            </div>
+
+                            <div>
+
+                                <div class="person-name">
+                                    <h3>Satya</h3>
+                                </div>
+
+                                <p>
+                                    Software Engineer
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <span class="status completed-status">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Completed
+                        </span>
+
+                    </div>
+
+
+                    <div class="swap-exchange compact">
+
+                        <div class="skill teach">
+
+                            <small>
+                                YOU TAUGHT
+                            </small>
+
+                            <strong>
+                                Python
+                            </strong>
+
+                        </div>
+
+                        <div class="swap-arrow">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+
+                        <div class="skill learn">
+
+                            <small>
+                                YOU LEARNED
+                            </small>
+
+                            <strong>
+                                DSA
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="completed-footer">
+
+                        <div class="rating">
+
+                            <span>Your rating</span>
+
+                            <strong>
+                                ★★★★★
+                            </strong>
+
+                        </div>
+
+                        <span>
+                            Completed 3 days ago
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+            </section>
+
+
+            <!-- EMPTY STATE -->
+
+            <div
+                class="empty-state"
+                id="emptyState"
+            >
+
+                <div>
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                </div>
+
+                <h2>
+                    No swaps found
+                </h2>
+
+                <p>
+                    Try another search or discover a new skill match.
+                </p>
+
+                <button onclick="location.href='find-match.html'">
+                    Find a Match
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<!-- ================= SWAP DETAIL MODAL ================= -->
+
+<div
+    class="modal-overlay"
+    id="swapModal"
+>
+
+    <div class="modal">
+
+        <button
+            class="close-modal"
+            onclick="closeSwapModal()"
+        >
+            ×
+        </button>
+
+        <span class="modal-eyebrow">
+            SKILL EXCHANGE
+        </span>
+
+        <h2 id="modalName">
+            Ashok
+        </h2>
+
+        <p id="modalRole">
+            Full Stack Developer
+        </p>
+
+
+        <div class="modal-match">
+
+            <strong>94%</strong>
+
+            <span>
+                compatibility
+            </span>
+
+        </div>
+
+
+        <div class="modal-exchange">
+
+            <div>
+                <small>YOU TEACH</small>
+                <strong>Python</strong>
+            </div>
+
+            <i class="fa-solid fa-arrows-left-right"></i>
+
+            <div>
+                <small>YOU LEARN</small>
+                <strong>React</strong>
+            </div>
+
+        </div>
+
+
+        <div class="modal-info">
+
+            <div>
+                <span>Sessions completed</span>
+                <strong>2 / 4</strong>
+            </div>
+
+            <div>
+                <span>Last session</span>
+                <strong>Yesterday</strong>
+            </div>
+
+            <div>
+                <span>Next session</span>
+                <strong>Tomorrow · 6:30 PM</strong>
+            </div>
+
+        </div>
+
+
+        <div class="modal-actions">
+
+            <button
+                class="secondary"
+                onclick="openChatFromModal()"
+            >
+                <i class="fa-regular fa-comment"></i>
+                Open Messages
+            </button>
+
+            <button
+                class="start-btn"
+                onclick="startSessionFromModal()"
+            >
+                Start Session
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= TOAST ================= -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+        <strong id="toastTitle">
+            Done
+        </strong>
+
+        <span id="toastMessage">
+            Action completed.
+        </span>
+    </div>
+
+</div>
+
+
+
+<script src="swaps.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skill Exchange Room | SkillSwap</title>
+
+    <link rel="stylesheet" href="skill-session.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="session-app">
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="session-header">
+
+        <a href="dashboard.html" class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <span>
+                Skill<span>Swap</span>
+            </span>
+
+        </a>
+
+
+        <div class="room-status">
+
+            <span class="live-dot"></span>
+
+            <span>Skill Exchange Room</span>
+
+            <small id="connectionStatus">
+                Connected
+            </small>
+
+        </div>
+
+
+        <div class="header-actions">
+
+            <button
+                class="header-btn"
+                id="notesBtn"
+                title="Notes"
+            >
+                <i class="fa-solid fa-note-sticky"></i>
+            </button>
+
+            <button
+                class="header-btn"
+                id="fullscreenBtn"
+                title="Fullscreen"
+            >
+                <i class="fa-solid fa-expand"></i>
+            </button>
+
+            <button
+                class="leave-btn"
+                id="leaveBtn"
+            >
+                Leave Room
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="session-main">
+
+
+        <!-- ================= LEFT ================= -->
+
+        <section class="session-content">
+
+
+            <!-- EXCHANGE HEADER -->
+
+            <div class="exchange-header">
+
+                <div>
+
+                    <div class="eyebrow">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        YOUR SKILL EXCHANGE
+                    </div>
+
+                    <h1>
+                        Python ↔ React
+                    </h1>
+
+                    <p>
+                        Share what you know. Learn what you need.
+                    </p>
+
+                </div>
+
+
+                <div class="session-timer">
+
+                    <span>SESSION TIME</span>
+
+                    <strong id="timer">
+                        00:00:00
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= PEOPLE ================= -->
+
+            <div class="people-grid">
+
+
+                <!-- YOU -->
+
+                <div class="person-card">
+
+                    <div class="video-placeholder you">
+
+                        <div class="video-avatar">
+                            M
+                        </div>
+
+                        <div class="video-name">
+                            You
+                            <span>●</span>
+                        </div>
+
+                        <div class="video-controls">
+
+                            <button
+                                class="video-control active"
+                                id="micBtn"
+                            >
+                                <i class="fa-solid fa-microphone"></i>
+                            </button>
+
+                            <button
+                                class="video-control active"
+                                id="cameraBtn"
+                            >
+                                <i class="fa-solid fa-video"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="person-footer">
+
+                        <div>
+                            <strong>You</strong>
+                            <span>Python Mentor</span>
+                        </div>
+
+                        <div class="skill-badge">
+                            Teaching
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PARTNER -->
+
+                <div class="person-card">
+
+                    <div class="video-placeholder partner">
+
+                        <div class="video-avatar partner-avatar">
+                            A
+                        </div>
+
+                        <div class="video-name">
+                            Ashok
+                            <span>●</span>
+                        </div>
+
+                        <div class="video-controls">
+
+                            <button
+                                class="video-control active"
+                                id="partnerMic"
+                            >
+                                <i class="fa-solid fa-microphone"></i>
+                            </button>
+
+                            <button
+                                class="video-control active"
+                            >
+                                <i class="fa-solid fa-video"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="person-footer">
+
+                        <div>
+                            <strong>Ashok</strong>
+                            <span>React Mentor</span>
+                        </div>
+
+                        <div class="skill-badge learning">
+                            Learning
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= EXCHANGE BAR ================= -->
+
+            <div class="exchange-bar">
+
+                <div class="exchange-side">
+
+                    <div class="exchange-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+
+                    <div>
+                        <small>YOU ARE TEACHING</small>
+                        <strong>Python</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="exchange-symbol">
+                    <i class="fa-solid fa-arrows-left-right"></i>
+                </div>
+
+
+                <div class="exchange-side">
+
+                    <div class="exchange-icon react">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+
+                    <div>
+                        <small>YOU ARE LEARNING</small>
+                        <strong>React</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= SESSION GOALS ================= -->
+
+            <div class="section-card">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">
+                            SESSION GOALS
+                        </span>
+
+                        <h2>
+                            Today's learning plan
+                        </h2>
+                    </div>
+
+                    <span
+                        class="progress-text"
+                        id="goalProgress"
+                    >
+                        1 / 4 complete
+                    </span>
+
+                </div>
+
+
+                <div class="goal-list" id="goalList">
+
+                    <label class="goal completed">
+
+                        <input
+                            type="checkbox"
+                            checked
+                        >
+
+                        <span class="checkmark">
+                            ✓
+                        </span>
+
+                        <span>
+                            React components basics
+                        </span>
+
+                    </label>
+
+
+                    <label class="goal">
+
+                        <input type="checkbox">
+
+                        <span class="checkmark">
+                            ✓
+                        </span>
+
+                        <span>
+                            Props & state
+                        </span>
+
+                    </label>
+
+
+                    <label class="goal">
+
+                        <input type="checkbox">
+
+                        <span class="checkmark">
+                            ✓
+                        </span>
+
+                        <span>
+                            Build a small component
+                        </span>
+
+                    </label>
+
+
+                    <label class="goal">
+
+                        <input type="checkbox">
+
+                        <span class="checkmark">
+                            ✓
+                        </span>
+
+                        <span>
+                            Python practice exchange
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= RESOURCES ================= -->
+
+            <div class="section-card">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">
+                            SHARED RESOURCES
+                        </span>
+
+                        <h2>
+                            Learning materials
+                        </h2>
+                    </div>
+
+                    <button
+                        class="small-action"
+                        id="addResourceBtn"
+                    >
+                        <i class="fa-solid fa-plus"></i>
+                        Add resource
+                    </button>
+
+                </div>
+
+
+                <div class="resource-grid">
+
+                    <div class="resource-card">
+
+                        <div class="resource-icon purple">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+
+                        <div>
+                            <strong>React Roadmap</strong>
+                            <span>Shared by Ashok</span>
+                        </div>
+
+                        <button>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="resource-card">
+
+                        <div class="resource-icon green">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+
+                        <div>
+                            <strong>Python Basics</strong>
+                            <span>Shared by you</span>
+                        </div>
+
+                        <button>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= RIGHT PANEL ================= -->
+
+        <aside class="session-sidebar">
+
+
+            <!-- SESSION INFO -->
+
+            <div class="side-card">
+
+                <div class="side-title">
+                    SESSION OVERVIEW
+                </div>
+
+                <div class="overview-row">
+
+                    <span>
+                        <i class="fa-solid fa-user-group"></i>
+                        Participants
+                    </span>
+
+                    <strong>2</strong>
+
+                </div>
+
+                <div class="overview-row">
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        Duration
+                    </span>
+
+                    <strong id="duration">
+                        00:00
+                    </strong>
+
+                </div>
+
+                <div class="overview-row">
+
+                    <span>
+                        <i class="fa-solid fa-bolt"></i>
+                        Match score
+                    </span>
+
+                    <strong class="match">
+                        94%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- MINI CHAT -->
+
+            <div class="side-card chat-card">
+
+                <div class="chat-heading">
+
+                    <div>
+                        <div class="side-title">
+                            QUICK CHAT
+                        </div>
+
+                        <span>
+                            Talk while you learn
+                        </span>
+                    </div>
+
+                    <span class="chat-online">
+                        ●
+                    </span>
+
+                </div>
+
+
+                <div
+                    class="mini-messages"
+                    id="miniMessages"
+                >
+
+                    <div class="mini-message received">
+                        Hey! Ready to start? 👋
+                    </div>
+
+                    <div class="mini-message sent">
+                        Yes! Let's go 🔥
+                    </div>
+
+                </div>
+
+
+                <div class="mini-composer">
+
+                    <input
+                        type="text"
+                        id="miniInput"
+                        placeholder="Type a message..."
+                    >
+
+                    <button id="miniSend">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTES -->
+
+            <div class="side-card notes-card">
+
+                <div class="side-title">
+                    SHARED NOTES
+                </div>
+
+                <textarea
+                    id="sharedNotes"
+                    placeholder="Write something useful for both of you..."
+                ></textarea>
+
+                <span class="save-status" id="saveStatus">
+                    Auto-saved locally
+                </span>
+
+            </div>
+
+
+
+            <!-- SESSION ACTION -->
+
+            <div class="end-card">
+
+                <div class="end-icon">
+                    <i class="fa-solid fa-flag-checkered"></i>
+                </div>
+
+                <h3>
+                    Finished learning?
+                </h3>
+
+                <p>
+                    Complete the session to update
+                    your learning progress.
+                </p>
+
+                <button id="completeBtn">
+                    Complete Session
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
+
+
+<!-- ================= COMPLETE MODAL ================= -->
+
+<div
+    class="modal-overlay"
+    id="completeModal"
+>
+
+    <div class="complete-modal">
+
+        <button
+            class="close-modal"
+            id="closeComplete"
+        >
+            ×
+        </button>
+
+        <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <span class="modal-eyebrow">
+            SESSION COMPLETED
+        </span>
+
+        <h2>
+            Great work! 🎉
+        </h2>
+
+        <p>
+            You completed your SkillSwap session.
+            How was your experience?
+        </p>
+
+
+        <div class="rating">
+
+            <button data-rating="1">★</button>
+            <button data-rating="2">★</button>
+            <button data-rating="3">★</button>
+            <button data-rating="4">★</button>
+            <button data-rating="5">★</button>
+
+        </div>
+
+        <p
+            class="rating-label"
+            id="ratingLabel"
+        >
+            Select a rating
+        </p>
+
+
+        <button
+            class="finish-btn"
+            id="finishBtn"
+        >
+            Save & Finish
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= TOAST ================= -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <div>
+        <strong id="toastTitle">
+            Success
+        </strong>
+
+        <p id="toastMessage">
+            Action completed.
+        </p>
+    </div>
+
+</div>
+
+
+<script src="skill-session.js"></script>
+
+</body>
+</html>

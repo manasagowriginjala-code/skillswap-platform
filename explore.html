@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Explore Skills | SkillSwap</title>
+
+    <meta
+        name="description"
+        content="Explore skills, discover mentors and find your perfect learning match on SkillSwap."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="explore.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="page-glow glow-one"></div>
+<div class="page-glow glow-two"></div>
+
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <a href="index.html" class="brand">
+
+        <div class="brand-logo">
+
+            <span>↗</span>
+            <span>↙</span>
+
+        </div>
+
+        <div class="brand-name">
+
+            Skill<span>Swap</span>
+
+        </div>
+
+    </a>
+
+
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="explore.html" class="active">
+            <i class="fa-solid fa-compass"></i>
+            Explore
+        </a>
+
+        <a href="challenges.html">
+            <i class="fa-solid fa-bolt"></i>
+            Challenges
+        </a>
+
+        <a href="profile.html" class="profile-link">
+
+            <span class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </span>
+
+            Profile
+
+        </a>
+
+    </nav>
+
+
+
+    <div class="nav-actions">
+
+        <button
+            class="nav-login"
+            onclick="window.location.href='login.html'"
+        >
+            Login
+        </button>
+
+        <button
+            class="join-button"
+            onclick="window.location.href='register.html'"
+        >
+            Join SkillSwap
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+
+
+    <button
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+</header>
+
+
+
+<!-- =====================================================
+     MOBILE NAV
+===================================================== -->
+
+<div class="mobile-nav" id="mobileNav">
+
+    <a href="index.html">
+        <i class="fa-solid fa-house"></i>
+        Home
+    </a>
+
+    <a href="explore.html">
+        <i class="fa-solid fa-compass"></i>
+        Explore
+    </a>
+
+    <a href="challenges.html">
+        <i class="fa-solid fa-bolt"></i>
+        Challenges
+    </a>
+
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+        Profile
+    </a>
+
+    <button onclick="window.location.href='register.html'">
+        Join SkillSwap →
+    </button>
+
+</div>
+
+
+
+<main>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="explore-hero">
+
+    <div class="hero-badge">
+
+        <span class="live-dot"></span>
+
+        <span>
+            1,000+ skills waiting to be discovered
+        </span>
+
+    </div>
+
+
+
+    <h1>
+
+        Discover your next
+
+        <span>
+            skill.
+        </span>
+
+    </h1>
+
+
+
+    <p>
+
+        Learn something new, find someone to teach you,
+        or discover people who want to learn what you know.
+
+    </p>
+
+
+
+    <!-- SEARCH -->
+
+    <div class="search-container">
+
+        <div class="search-icon">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+        <input
+            type="text"
+            id="skillSearch"
+            placeholder="Search for a skill, topic or category..."
+            autocomplete="off"
+        >
+
+        <button
+            class="clear-search"
+            id="clearSearch"
+        >
+            ×
+        </button>
+
+        <button
+            class="search-button"
+            id="searchButton"
+        >
+            Search
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+
+
+    <div
+        class="search-suggestions"
+        id="searchSuggestions"
+    >
+
+        <span>Try:</span>
+
+        <button data-search="Python">
+            Python
+        </button>
+
+        <button data-search="DSA">
+            DSA
+        </button>
+
+        <button data-search="UI UX">
+            UI/UX
+        </button>
+
+        <button data-search="Communication">
+            Communication
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     QUICK STATS
+===================================================== -->
+
+<section class="quick-stats">
+
+    <div class="quick-stat">
+
+        <div class="stat-icon purple">
+            <i class="fa-solid fa-layer-group"></i>
+        </div>
+
+        <div>
+            <strong>1,000+</strong>
+            <span>Skills</span>
+        </div>
+
+    </div>
+
+
+
+    <div class="quick-stat">
+
+        <div class="stat-icon green">
+            <i class="fa-solid fa-user-group"></i>
+        </div>
+
+        <div>
+            <strong>500+</strong>
+            <span>Learners</span>
+        </div>
+
+    </div>
+
+
+
+    <div class="quick-stat">
+
+        <div class="stat-icon orange">
+            <i class="fa-solid fa-person-chalkboard"></i>
+        </div>
+
+        <div>
+            <strong>120+</strong>
+            <span>Mentors</span>
+        </div>
+
+    </div>
+
+
+
+    <div class="quick-stat">
+
+        <div class="stat-icon blue">
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div>
+            <strong>4.9/5</strong>
+            <span>Community rating</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MAIN EXPLORE AREA
+===================================================== -->
+
+<section class="explore-area">
+
+
+    <!-- =================================================
+         SIDEBAR
+    ================================================= -->
+
+    <aside class="filter-sidebar">
+
+        <div class="filter-header">
+
+            <div>
+
+                <span>
+                    EXPLORE
+                </span>
+
+                <h3>
+                    Find your path
+                </h3>
+
+            </div>
+
+            <button id="resetFilters">
+                Reset
+            </button>
+
+        </div>
+
+
+
+        <!-- CATEGORY -->
+
+        <div class="filter-group">
+
+            <label>
+                Category
+            </label>
+
+            <button
+                class="category-filter active"
+                data-category="all"
+            >
+                <span>
+                    <i class="fa-solid fa-border-all"></i>
+                    All Skills
+                </span>
+
+                <b>28</b>
+            </button>
+
+
+
+            <button
+                class="category-filter"
+                data-category="technology"
+            >
+                <span>
+                    <i class="fa-solid fa-code"></i>
+                    Technology
+                </span>
+
+                <b>12</b>
+            </button>
+
+
+
+            <button
+                class="category-filter"
+                data-category="design"
+            >
+                <span>
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    Design
+                </span>
+
+                <b>6</b>
+            </button>
+
+
+
+            <button
+                class="category-filter"
+                data-category="communication"
+            >
+                <span>
+                    <i class="fa-solid fa-comments"></i>
+                    Communication
+                </span>
+
+                <b>4</b>
+            </button>
+
+
+
+            <button
+                class="category-filter"
+                data-category="business"
+            >
+                <span>
+                    <i class="fa-solid fa-chart-line"></i>
+                    Business
+                </span>
+
+                <b>3</b>
+            </button>
+
+
+
+            <button
+                class="category-filter"
+                data-category="creative"
+            >
+                <span>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Creative
+                </span>
+
+                <b>3</b>
+            </button>
+
+        </div>
+
+
+
+        <!-- LEVEL -->
+
+        <div class="filter-group">
+
+            <label>
+                Learning level
+            </label>
+
+            <div class="level-options">
+
+                <button
+                    class="level-btn active"
+                    data-level="all"
+                >
+                    All
+                </button>
+
+                <button
+                    class="level-btn"
+                    data-level="beginner"
+                >
+                    Beginner
+                </button>
+
+                <button
+                    class="level-btn"
+                    data-level="intermediate"
+                >
+                    Intermediate
+                </button>
+
+                <button
+                    class="level-btn"
+                    data-level="advanced"
+                >
+                    Advanced
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MENTOR -->
+
+        <div class="filter-group">
+
+            <label>
+                Mentor availability
+            </label>
+
+            <label class="switch-row">
+
+                <span>
+                    Available now
+                </span>
+
+                <input
+                    type="checkbox"
+                    id="mentorAvailable"
+                >
+
+                <span class="switch"></span>
+
+            </label>
+
+        </div>
+
+
+
+        <!-- BEGINNER -->
+
+        <div class="beginner-sidebar-card">
+
+            <div class="beginner-sidebar-icon">
+                🌱
+            </div>
+
+            <strong>
+                Starting from zero?
+            </strong>
+
+            <p>
+                Discover skills specially selected
+                for complete beginners.
+            </p>
+
+            <button id="beginnerOnlyBtn">
+                Explore Beginner Skills
+                →
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         CONTENT
+    ================================================= -->
+
+    <div class="explore-content">
+
+
+        <!-- RECOMMENDATION -->
+
+        <div class="recommendation-card">
+
+            <div class="recommendation-icon">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            </div>
+
+            <div class="recommendation-text">
+
+                <span>
+                    SMART RECOMMENDATION
+                </span>
+
+                <h3>
+                    Skills picked for your journey
+                </h3>
+
+                <p>
+                    Based on your learning interests,
+                    these skills could be a great next step.
+                </p>
+
+            </div>
+
+            <button
+                class="recommendation-button"
+                id="recommendButton"
+            >
+                Show me
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+
+
+        <!-- SECTION HEADER -->
+
+        <div class="content-heading">
+
+            <div>
+
+                <span>
+                    DISCOVER
+                </span>
+
+                <h2>
+                    Popular skills
+                </h2>
+
+            </div>
+
+
+
+            <div class="sort-wrapper">
+
+                <label for="sortSkills">
+                    Sort by
+                </label>
+
+                <select id="sortSkills">
+
+                    <option value="popular">
+                        Most Popular
+                    </option>
+
+                    <option value="rating">
+                        Highest Rated
+                    </option>
+
+                    <option value="mentors">
+                        Most Mentors
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SKILL GRID -->
+
+        <div
+            class="skills-grid"
+            id="skillsGrid"
+        >
+
+
+            <!-- ================= DSA ================= -->
+
+            <article
+                class="skill-card"
+                data-category="technology"
+                data-level="beginner intermediate"
+                data-mentor="true"
+                data-name="DSA"
+                data-rating="4.9"
+                data-mentors="42"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon purple-icon">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        TECHNOLOGY
+                    </div>
+
+                    <h3>
+                        Data Structures & Algorithms
+                    </h3>
+
+                    <p>
+                        Build strong problem-solving skills
+                        through practical DSA learning.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Problem Solving</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.9
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            42 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="DSA"
+                >
+                    Explore DSA
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= PYTHON ================= -->
+
+            <article
+                class="skill-card"
+                data-category="technology"
+                data-level="beginner intermediate"
+                data-mentor="true"
+                data-name="Python"
+                data-rating="4.8"
+                data-mentors="36"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon green-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        TECHNOLOGY
+                    </div>
+
+                    <h3>
+                        Python Programming
+                    </h3>
+
+                    <p>
+                        Start coding from the basics and
+                        build real-world Python skills.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Popular</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.8
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            36 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="Python"
+                >
+                    Explore Python
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= WEB DEVELOPMENT ================= -->
+
+            <article
+                class="skill-card"
+                data-category="technology"
+                data-level="beginner intermediate advanced"
+                data-mentor="true"
+                data-name="Web Development"
+                data-rating="4.9"
+                data-mentors="51"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon blue-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        TECHNOLOGY
+                    </div>
+
+                    <h3>
+                        Web Development
+                    </h3>
+
+                    <p>
+                        Learn how modern websites are designed,
+                        developed and deployed.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Advanced</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.9
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            51 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="Web Development"
+                >
+                    Explore Web Dev
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= UI UX ================= -->
+
+            <article
+                class="skill-card"
+                data-category="design"
+                data-level="beginner intermediate advanced"
+                data-mentor="true"
+                data-name="UI UX Design"
+                data-rating="4.9"
+                data-mentors="29"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon pink-icon">
+                        <i class="fa-solid fa-pen-ruler"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        DESIGN
+                    </div>
+
+                    <h3>
+                        UI / UX Design
+                    </h3>
+
+                    <p>
+                        Create beautiful interfaces and
+                        meaningful digital experiences.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Figma</span>
+                        <span>UI/UX</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.9
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            29 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="UI UX Design"
+                >
+                    Explore UI/UX
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= COMMUNICATION ================= -->
+
+            <article
+                class="skill-card"
+                data-category="communication"
+                data-level="beginner intermediate"
+                data-mentor="true"
+                data-name="Communication"
+                data-rating="4.8"
+                data-mentors="24"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon orange-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        COMMUNICATION
+                    </div>
+
+                    <h3>
+                        Communication Skills
+                    </h3>
+
+                    <p>
+                        Improve speaking, confidence,
+                        presentations and conversations.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Speaking</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.8
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            24 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="Communication"
+                >
+                    Explore Communication
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= ENGLISH ================= -->
+
+            <article
+                class="skill-card"
+                data-category="communication"
+                data-level="beginner intermediate"
+                data-mentor="true"
+                data-name="English Speaking"
+                data-rating="4.7"
+                data-mentors="31"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon cyan-icon">
+                        <i class="fa-solid fa-language"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        COMMUNICATION
+                    </div>
+
+                    <h3>
+                        English Speaking
+                    </h3>
+
+                    <p>
+                        Practice everyday English and become
+                        more confident while speaking.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Speaking</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.7
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            31 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="English Speaking"
+                >
+                    Explore English
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= PHOTOGRAPHY ================= -->
+
+            <article
+                class="skill-card"
+                data-category="creative"
+                data-level="beginner intermediate advanced"
+                data-mentor="false"
+                data-name="Photography"
+                data-rating="4.8"
+                data-mentors="18"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon violet-icon">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        CREATIVE
+                    </div>
+
+                    <h3>
+                        Photography
+                    </h3>
+
+                    <p>
+                        Learn composition, camera basics,
+                        editing and visual storytelling.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Creative</span>
+                        <span>Visual</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.8
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            18 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="Photography"
+                >
+                    Explore Photography
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+
+
+            <!-- ================= LOGICAL THINKING ================= -->
+
+            <article
+                class="skill-card"
+                data-category="business"
+                data-level="beginner"
+                data-mentor="true"
+                data-name="Logical Thinking"
+                data-rating="4.9"
+                data-mentors="21"
+            >
+
+                <div class="skill-card-top">
+
+                    <div class="skill-icon yellow-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <button class="favorite-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="skill-card-body">
+
+                    <div class="skill-category">
+                        PROBLEM SOLVING
+                    </div>
+
+                    <h3>
+                        Logical Thinking
+                    </h3>
+
+                    <p>
+                        Train your reasoning ability through
+                        puzzles, patterns and challenges.
+                    </p>
+
+
+
+                    <div class="skill-tags">
+
+                        <span>Beginner</span>
+                        <span>Daily Practice</span>
+
+                    </div>
+
+
+
+                    <div class="skill-meta">
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            4.9
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-user-group"></i>
+                            21 mentors
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    class="skill-action"
+                    data-skill="Logical Thinking"
+                >
+                    Explore Logic
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </article>
+
+        </div>
+
+
+
+        <!-- NO RESULTS -->
+
+        <div
+            class="no-results"
+            id="noResults"
+        >
+
+            <div class="no-results-icon">
+                🔎
+            </div>
+
+            <h3>
+                No matching skills found
+            </h3>
+
+            <p>
+                Try another search or reset your filters.
+            </p>
+
+            <button id="noResultReset">
+                Reset Explore
+            </button>
+
+        </div>
+
+
+
+        <!-- =================================================
+             BEGINNER ZONE
+        ================================================= -->
+
+        <section class="beginner-zone">
+
+            <div class="beginner-zone-content">
+
+                <div class="beginner-zone-copy">
+
+                    <span class="small-label">
+                        🌱 ZERO EXPERIENCE NEEDED
+                    </span>
+
+                    <h2>
+                        Start with
+                        <span>something.</span>
+                    </h2>
+
+                    <p>
+                        You don't need a skill to become part
+                        of SkillSwap. Pick something you're
+                        curious about and begin your journey.
+                    </p>
+
+                    <button
+                        class="beginner-cta"
+                        id="startBeginner"
+                    >
+                        Start from Zero
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+
+
+                <div class="beginner-visual">
+
+                    <div class="beginner-circle">
+
+                        <div class="beginner-center">
+                            🌱
+                        </div>
+
+                        <span class="orbit-text text-one">
+                            Learn
+                        </span>
+
+                        <span class="orbit-text text-two">
+                            Practice
+                        </span>
+
+                        <span class="orbit-text text-three">
+                            Grow
+                        </span>
+
+                        <span class="orbit-text text-four">
+                            Share
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MENTOR CTA
+        ================================================= -->
+
+        <section class="mentor-cta">
+
+            <div class="mentor-cta-icon">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+
+            <div class="mentor-cta-content">
+
+                <span>
+                    NEED GUIDANCE?
+                </span>
+
+                <h2>
+                    Find someone who can teach you.
+                </h2>
+
+                <p>
+                    Explore mentors who are ready to share
+                    their knowledge and help you grow.
+                </p>
+
+            </div>
+
+            <button
+                id="findMentorBtn"
+                class="mentor-cta-button"
+                 onclick="window.location.href='free-mentors.html'"
+            >
+                Find a Mentor
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </section>
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<!-- =====================================================
+     SKILL MODAL
+===================================================== -->
+
+<div
+    class="modal-overlay"
+    id="skillModal"
+>
+
+    <div class="skill-modal">
+
+        <button
+            class="modal-close"
+            id="modalClose"
+        >
+            ×
+        </button>
+
+        <div class="modal-icon" id="modalIcon">
+            ✦
+        </div>
+
+        <span class="modal-label">
+            SKILL DISCOVERY
+        </span>
+
+        <h2 id="modalTitle">
+            Explore this skill
+        </h2>
+
+        <p id="modalDescription">
+            Discover people, mentors and learning paths.
+        </p>
+
+
+
+        <div class="modal-stats">
+
+            <div>
+                <strong id="modalRating">
+                    4.9
+                </strong>
+                <span>Rating</span>
+            </div>
+
+            <div>
+                <strong id="modalMentors">
+                    42
+                </strong>
+                <span>Mentors</span>
+            </div>
+
+            <div>
+                <strong>
+                    Free
+                </strong>
+                <span>Start learning</span>
+            </div>
+
+        </div>
+
+
+
+        <button
+            class="modal-primary"
+            id="modalContinue"
+        >
+            Find Learning Partners
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+
+        <strong id="toastTitle">
+            Done!
+        </strong>
+
+        <span id="toastMessage">
+            Your action was completed.
+        </span>
+
+    </div>
+
+</div>
+
+
+
+<script src="explore.js"></script>
+
+</body>
+
+</html>

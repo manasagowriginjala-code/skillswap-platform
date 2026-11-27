@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Mentors | SkillSwap</title>
+
+    <meta
+        name="description"
+        content="Find free mentors on SkillSwap and start learning from zero."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="free-mentors.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="mentor-navbar">
+
+    <a href="index.html" class="mentor-brand">
+
+        <div class="brand-mark">
+            <span>↗</span>
+            <span>↙</span>
+        </div>
+
+        <div>
+            Skill<span>Swap</span>
+        </div>
+
+    </a>
+
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="explore.html">
+            <i class="fa-solid fa-compass"></i>
+            Explore
+        </a>
+
+        <a href="how-it-works.html">
+            <i class="fa-solid fa-circle-info"></i>
+            How It Works
+        </a>
+
+        <a href="community.html">
+            <i class="fa-solid fa-users"></i>
+            Community
+        </a>
+
+    </nav>
+
+    <button
+        class="nav-profile"
+        onclick="window.location.href='profile.html'"
+        title="My Profile"
+    >
+        <i class="fa-solid fa-user"></i>
+    </button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section class="mentor-hero">
+
+    <div class="hero-glow glow-one"></div>
+    <div class="hero-glow glow-two"></div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span class="live-dot"></span>
+            FREE MENTORSHIP NETWORK
+        </div>
+
+        <h1>
+            Start from zero.
+            <span>Learn from someone.</span>
+        </h1>
+
+        <p>
+            You don't need to already have a skill.
+            Choose what you want to learn and discover
+            people willing to guide you — completely free.
+        </p>
+
+        <div class="hero-actions">
+
+            <button
+                class="primary-btn"
+                onclick="focusSearch()"
+            >
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Find a Mentor
+            </button>
+
+            <button
+                class="secondary-btn"
+                onclick="showHowMentorshipWorks()"
+            >
+                <i class="fa-regular fa-circle-play"></i>
+                How mentorship works
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LIVE NETWORK CARD -->
+
+    <div class="network-card">
+
+        <div class="network-header">
+
+            <div>
+                <span>LIVE NETWORK</span>
+                <h3>Mentors ready to guide</h3>
+            </div>
+
+            <div class="network-status">
+                <span></span>
+                Live
+            </div>
+
+        </div>
+
+
+        <div class="network-visual">
+
+            <div class="network-circle circle-1"></div>
+            <div class="network-circle circle-2"></div>
+
+            <div class="network-center">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="network-person p1">
+                A
+            </div>
+
+            <div class="network-person p2">
+                G
+            </div>
+
+            <div class="network-person p3">
+                S
+            </div>
+
+            <div class="network-person p4">
+                K
+            </div>
+
+            <div class="network-person p5">
+                S
+            </div>
+
+        </div>
+
+
+        <div class="network-stats">
+
+            <div>
+                <strong>5</strong>
+                <span>Mentors</span>
+            </div>
+
+            <div>
+                <strong>20+</strong>
+                <span>Skills</span>
+            </div>
+
+            <div>
+                <strong>Free</strong>
+                <span>Always</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH AREA ================= -->
+
+<section class="mentor-search-section">
+
+    <div class="search-heading">
+
+        <div>
+            <span class="section-kicker">
+                FIND YOUR GUIDE
+            </span>
+
+            <h2>
+                What do you want to learn?
+            </h2>
+
+            <p>
+                Search by mentor name or skill.
+            </p>
+        </div>
+
+        <div class="result-count">
+            <strong id="resultCount">5</strong>
+            <span>mentors available</span>
+        </div>
+
+    </div>
+
+
+    <div class="search-panel">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="mentorSearch"
+                placeholder="Try “Python”, “DSA”, “UI/UX”..."
+                autocomplete="off"
+            >
+
+            <button
+                id="clearSearch"
+                class="clear-search"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <div class="filter-row">
+
+            <div class="filter-group">
+
+                <span>Skill</span>
+
+                <select id="skillFilter">
+
+                    <option value="all">
+                        All Skills
+                    </option>
+
+                    <option value="programming">
+                        Programming
+                    </option>
+
+                    <option value="dsa">
+                        DSA
+                    </option>
+
+                    <option value="frontend">
+                        Frontend
+                    </option>
+
+                    <option value="uiux">
+                        UI / UX
+                    </option>
+
+                    <option value="python">
+                        Python
+                    </option>
+
+                    <option value="communication">
+                        Communication
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <span>Availability</span>
+
+                <select id="availabilityFilter">
+
+                    <option value="all">
+                        Everyone
+                    </option>
+
+                    <option value="online">
+                        Online now
+                    </option>
+
+                    <option value="available">
+                        Available today
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <span>Sort by</span>
+
+                <select id="sortFilter">
+
+                    <option value="recommended">
+                        Recommended
+                    </option>
+
+                    <option value="rating">
+                        Highest rated
+                    </option>
+
+                    <option value="experience">
+                        Most experienced
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENTOR GRID ================= -->
+
+<section class="mentor-grid-section">
+
+    <div
+        class="mentor-grid"
+        id="mentorGrid"
+    ></div>
+
+
+    <!-- EMPTY STATE -->
+
+    <div
+        class="empty-state"
+        id="emptyState"
+    >
+
+        <div class="empty-icon">
+            <i class="fa-solid fa-compass"></i>
+        </div>
+
+        <h3>
+            No matching mentors found
+        </h3>
+
+        <p>
+            Try another skill or remove some filters.
+        </p>
+
+        <button onclick="resetFilters()">
+            Reset filters
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY FREE ================= -->
+
+<section class="why-section">
+
+    <div class="why-heading">
+
+        <span class="section-kicker">
+            WHY FREE MENTORSHIP?
+        </span>
+
+        <h2>
+            Learning shouldn't have a barrier.
+        </h2>
+
+        <p>
+            SkillSwap connects beginners with people
+            who genuinely want to help others grow.
+        </p>
+
+    </div>
+
+
+    <div class="why-grid">
+
+        <article class="why-card">
+
+            <div class="why-icon purple">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <h3>
+                Start with zero skills
+            </h3>
+
+            <p>
+                You can join even if you have nothing
+                to teach yet.
+            </p>
+
+        </article>
+
+
+        <article class="why-card">
+
+            <div class="why-icon green">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <h3>
+                Completely free
+            </h3>
+
+            <p>
+                No payment is required to begin
+                your mentorship journey.
+            </p>
+
+        </article>
+
+
+        <article class="why-card">
+
+            <div class="why-icon orange">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <h3>
+                Learn by doing
+            </h3>
+
+            <p>
+                Mentors help you move from theory
+                toward practical learning.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="mentor-cta">
+
+    <div>
+
+        <span class="section-kicker">
+            READY?
+        </span>
+
+        <h2>
+            Your first skill can start today.
+        </h2>
+
+        <p>
+            Pick a mentor, send a request and begin
+            your learning journey.
+        </p>
+
+    </div>
+
+    <button onclick="focusSearch()">
+        Find My Mentor
+        <i class="fa-solid fa-arrow-right"></i>
+    </button>
+
+</section>
+
+</main>
+
+
+<!-- ================= PROFILE MODAL ================= -->
+
+<div
+    class="modal-overlay"
+    id="profileModal"
+>
+
+    <div class="profile-modal">
+
+        <button
+            class="modal-close"
+            onclick="closeModal()"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div
+            class="modal-avatar"
+            id="modalAvatar"
+        >
+            A
+        </div>
+
+        <span
+            class="modal-status"
+            id="modalStatus"
+        >
+            ● Online
+        </span>
+
+        <h2 id="modalName">
+            Ashok
+        </h2>
+
+        <p
+            class="modal-role"
+            id="modalRole"
+        >
+            Full Stack Developer
+        </p>
+
+        <div
+            class="modal-rating"
+            id="modalRating"
+        >
+            ★ 4.9
+        </div>
+
+        <div
+            class="modal-skills"
+            id="modalSkills"
+        ></div>
+
+        <div class="modal-info">
+
+            <div>
+                <i class="fa-solid fa-clock"></i>
+                <span id="modalAvailability">
+                    Available today
+                </span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-award"></i>
+                <span id="modalExperience">
+                    3+ years experience
+                </span>
+            </div>
+
+        </div>
+
+        <button
+            class="request-btn"
+            id="modalRequest"
+        >
+            Request Free Mentorship
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= TOAST ================= -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+        <strong id="toastTitle">
+            Done!
+        </strong>
+
+        <span id="toastMessage">
+            Your action was completed.
+        </span>
+    </div>
+
+</div>
+
+
+<script src="free-mentors.js"></script>
+
+</body>
+</html>

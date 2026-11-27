@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | SkillSwap</title>
+
+    <link rel="stylesheet" href="profile.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+<!-- =====================================================
+                    NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="brand" onclick="goHome()">
+
+        <div class="brand-logo">
+            <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+
+        <span>
+            Skill<span>Swap</span>
+        </span>
+
+    </div>
+
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="challenges.html">
+            <i class="fa-solid fa-bolt"></i>
+            Challenges
+        </a>
+
+        <a href="free-mentors.html">
+            <i class="fa-solid fa-user-graduate"></i>
+            Mentors
+        </a>
+
+        <a href="profile.html" class="active">
+            <i class="fa-solid fa-user"></i>
+            Profile
+        </a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <button
+            class="notification-btn"
+            id="notificationBtn"
+            title="Notifications"
+        >
+
+            <i class="fa-regular fa-bell"></i>
+
+            <span class="notification-dot"></span>
+
+        </button>
+
+
+        <div class="mini-profile">
+
+            <div class="mini-avatar">
+                M
+            </div>
+
+            <span>Manasa</span>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+                    PAGE
+===================================================== -->
+
+<main class="page-container">
+
+
+<!-- =====================================================
+                    WELCOME
+===================================================== -->
+
+<section class="welcome-row">
+
+    <div>
+
+        <span class="eyebrow">
+            <span class="live-dot"></span>
+            YOUR SKILLSWAP SPACE
+        </span>
+
+        <h1>
+            Welcome back,
+            <span>Manasa</span> 👋
+        </h1>
+
+        <p>
+            Your learning journey is growing every day.
+            Keep learning, keep sharing, keep moving forward.
+        </p>
+
+    </div>
+
+
+    <button
+        class="edit-profile-btn"
+        id="editProfileBtn"
+    >
+
+        <i class="fa-solid fa-pen"></i>
+
+        Edit Profile
+
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+                    PROFILE HERO
+===================================================== -->
+
+<section class="profile-hero">
+
+    <div class="hero-left">
+
+        <div class="profile-avatar-wrap">
+
+            <div class="profile-avatar">
+                M
+            </div>
+
+            <span class="online-status"></span>
+
+            <button class="avatar-edit">
+                <i class="fa-solid fa-camera"></i>
+            </button>
+
+        </div>
+
+
+        <div class="profile-info">
+
+            <div class="name-line">
+
+                <h2>Manasa Gowri</h2>
+
+                <span class="verified">
+                    <i class="fa-solid fa-check"></i>
+                </span>
+
+            </div>
+
+            <p class="username">
+                @manasa • SkillSwap member
+            </p>
+
+            <p class="bio">
+                Learning, sharing and growing one skill at a time.
+                Always curious. Always improving. 🌱
+            </p>
+
+
+            <div class="profile-tags">
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    India
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-calendar"></i>
+                    Joined 2026
+                </span>
+
+                <span class="available">
+                    <span></span>
+                    Open to skill exchange
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-right">
+
+        <div class="level-card">
+
+            <div class="level-top">
+
+                <span>LEVEL 07</span>
+
+                <i class="fa-solid fa-crown"></i>
+
+            </div>
+
+            <h3>Skill Explorer</h3>
+
+            <div class="level-progress">
+
+                <div
+                    class="level-fill"
+                    id="levelFill"
+                ></div>
+
+            </div>
+
+            <p>
+                <strong>720 XP</strong>
+                <span>280 XP to next level</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                    STATS
+===================================================== -->
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+
+        <div class="stat-icon purple">
+            <i class="fa-solid fa-fire"></i>
+        </div>
+
+        <div>
+            <span class="stat-label">Current Streak</span>
+            <strong>
+                <span class="counter" data-target="12">0</span>
+                days
+            </strong>
+        </div>
+
+        <small class="positive">
+            +2 this week
+        </small>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+
+        <div>
+            <span class="stat-label">Global Rank</span>
+            <strong>
+                #<span class="counter" data-target="128">0</span>
+            </strong>
+        </div>
+
+        <small class="positive">
+            ↑ 14 places
+        </small>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div>
+            <span class="stat-label">XP Earned</span>
+            <strong>
+                <span class="counter" data-target="720">0</span>
+            </strong>
+        </div>
+
+        <small>
+            This month
+        </small>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+            <i class="fa-solid fa-handshake"></i>
+        </div>
+
+        <div>
+            <span class="stat-label">Skill Exchanges</span>
+            <strong>
+                <span class="counter" data-target="18">0</span>
+            </strong>
+        </div>
+
+        <small class="positive">
+            3 active
+        </small>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                    MAIN GRID
+===================================================== -->
+
+<div class="dashboard-grid">
+
+
+<!-- =====================================================
+                    LEFT COLUMN
+===================================================== -->
+
+<div class="left-column">
+
+
+<!-- ================= SKILLS ================= -->
+
+<section class="dashboard-card">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                WHAT I CAN SHARE
+            </span>
+
+            <h2>My Skills</h2>
+
+        </div>
+
+        <button class="icon-button">
+            <i class="fa-solid fa-plus"></i>
+        </button>
+
+    </div>
+
+
+    <div class="skills-container">
+
+        <div class="skill-item">
+
+            <div class="skill-icon coding">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <div class="skill-content">
+
+                <div class="skill-title">
+
+                    <strong>Programming</strong>
+
+                    <span>Advanced</span>
+
+                </div>
+
+                <div class="skill-bar">
+                    <span style="width:88%"></span>
+                </div>
+
+                <small>
+                    88% skill strength
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="skill-item">
+
+            <div class="skill-icon web">
+                <i class="fa-solid fa-globe"></i>
+            </div>
+
+            <div class="skill-content">
+
+                <div class="skill-title">
+
+                    <strong>Web Development</strong>
+
+                    <span>Intermediate</span>
+
+                </div>
+
+                <div class="skill-bar">
+                    <span style="width:72%"></span>
+                </div>
+
+                <small>
+                    72% skill strength
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="skill-item">
+
+            <div class="skill-icon design">
+                <i class="fa-solid fa-palette"></i>
+            </div>
+
+            <div class="skill-content">
+
+                <div class="skill-title">
+
+                    <strong>UI Design</strong>
+
+                    <span>Intermediate</span>
+
+                </div>
+
+                <div class="skill-bar">
+                    <span style="width:65%"></span>
+                </div>
+
+                <small>
+                    65% skill strength
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= LEARNING ================= -->
+
+<section class="dashboard-card">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                WHAT I WANT TO LEARN
+            </span>
+
+            <h2>Learning Goals</h2>
+
+        </div>
+
+        <button class="outline-small">
+            + Add goal
+        </button>
+
+    </div>
+
+
+    <div class="learning-grid">
+
+        <div class="learning-card">
+
+            <div class="learning-icon">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div>
+
+                <strong>Artificial Intelligence</strong>
+
+                <span>Learning progress</span>
+
+                <div class="progress-line">
+                    <span style="width:42%"></span>
+                </div>
+
+                <small>42% completed</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="learning-card">
+
+            <div class="learning-icon">
+                <i class="fa-solid fa-database"></i>
+            </div>
+
+            <div>
+
+                <strong>SQL & Databases</strong>
+
+                <span>Learning progress</span>
+
+                <div class="progress-line">
+                    <span style="width:68%"></span>
+                </div>
+
+                <small>68% completed</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ACTIVITY ================= -->
+
+<section class="dashboard-card">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                YOUR JOURNEY
+            </span>
+
+            <h2>Recent Activity</h2>
+
+        </div>
+
+        <button class="text-button">
+            View all
+        </button>
+
+    </div>
+
+
+    <div class="activity-list">
+
+
+        <div class="activity">
+
+            <div class="activity-icon challenge-icon">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+
+                <strong>Completed Daily Logic Challenge</strong>
+
+                <span>
+                    Earned +40 XP • Today
+                </span>
+
+            </div>
+
+            <b>+40 XP</b>
+
+        </div>
+
+
+        <div class="activity">
+
+            <div class="activity-icon mentor-icon">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+
+            <div>
+
+                <strong>Joined a mentorship session</strong>
+
+                <span>
+                    Web Development • Yesterday
+                </span>
+
+            </div>
+
+            <b>+25 XP</b>
+
+        </div>
+
+
+        <div class="activity">
+
+            <div class="activity-icon exchange-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <div>
+
+                <strong>Completed a skill exchange</strong>
+
+                <span>
+                    Programming ↔ UI Design
+                </span>
+
+            </div>
+
+            <b>+60 XP</b>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+
+
+<!-- =====================================================
+                    RIGHT COLUMN
+===================================================== -->
+
+<aside class="right-column">
+
+
+<!-- ================= DAILY CHALLENGE ================= -->
+
+<section class="challenge-card">
+
+    <div class="challenge-glow"></div>
+
+    <div class="challenge-top">
+
+        <span>
+            <i class="fa-solid fa-bolt"></i>
+            DAILY CHALLENGE
+        </span>
+
+        <div class="challenge-timer" id="challengeTimer">
+            23:59:59
+        </div>
+
+    </div>
+
+
+    <h2>
+        Can you solve today's
+        <span>Logic Sprint?</span>
+    </h2>
+
+    <p>
+        Complete today's challenge and keep
+        your learning streak alive.
+    </p>
+
+
+    <div class="challenge-meta">
+
+        <span>
+            <i class="fa-solid fa-star"></i>
+            +50 XP
+        </span>
+
+        <span>
+            <i class="fa-solid fa-users"></i>
+            2.4K playing
+        </span>
+
+    </div>
+
+
+    <button
+        class="challenge-button"
+        onclick="startChallenge()"
+    >
+
+        Start Challenge
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </button>
+
+</section>
+
+
+
+<!-- ================= MENTORSHIP ================= -->
+
+<section class="dashboard-card mentor-dashboard">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                FREE FOR BEGINNERS
+            </span>
+
+            <h2>Mentorship</h2>
+
+        </div>
+
+        <span class="mentor-status">
+            <span></span>
+            Available
+        </span>
+
+    </div>
+
+
+    <div class="mentor-box">
+
+        <div class="mentor-avatar">
+            <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+        <div>
+
+            <strong>Need a mentor?</strong>
+
+            <p>
+                No skill yet? That's completely okay.
+                Find a mentor and start learning for free.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="mentor-button"
+        onclick="window.location.href='free-mentors.html'"
+    >
+<a href="free-mentors.html">
+        Find a Mentor</a>
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </button>
+
+</section>
+
+
+
+<!-- ================= BADGES ================= -->
+
+<section class="dashboard-card">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                ACHIEVEMENTS
+            </span>
+
+            <h2>Your Badges</h2>
+
+        </div>
+
+        <button class="text-button">
+            See all
+        </button>
+
+    </div>
+
+
+    <div class="badges">
+
+        <div
+            class="badge unlocked"
+            title="7 day streak"
+        >
+
+            <i class="fa-solid fa-fire"></i>
+
+        </div>
+
+
+        <div
+            class="badge unlocked"
+            title="First challenge"
+        >
+
+            <i class="fa-solid fa-bolt"></i>
+
+        </div>
+
+
+        <div
+            class="badge unlocked"
+            title="First skill exchange"
+        >
+
+            <i class="fa-solid fa-handshake"></i>
+
+        </div>
+
+
+        <div
+            class="badge locked"
+            title="Locked"
+        >
+
+            <i class="fa-solid fa-lock"></i>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= MATCHES ================= -->
+
+<section class="dashboard-card">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-kicker">
+                SMART MATCHING
+            </span>
+
+            <h2>Skill Matches</h2>
+
+        </div>
+
+        <span class="match-count">
+            6 found
+        </span>
+
+    </div>
+
+
+    <div class="match-user">
+
+        <div class="match-avatar avatar-one">
+            A
+        </div>
+
+        <div class="match-info">
+
+            <strong>Ashok</strong>
+
+            <span>
+                Can teach Java
+            </span>
+
+        </div>
+
+        <div class="match-percent">
+            94%
+        </div>
+
+    </div>
+
+
+    <div class="match-user">
+
+        <div class="match-avatar avatar-two">
+            G
+        </div>
+
+        <div class="match-info">
+
+            <strong>Gowri</strong>
+
+            <span>
+                Can teach UI Design
+            </span>
+
+        </div>
+
+        <div class="match-percent">
+            89%
+        </div>
+
+    </div>
+
+
+    <button
+        class="discover-button"
+        onclick="discoverMatches()"
+    >
+
+        Discover More Matches
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </button>
+
+</section>
+
+</aside>
+
+</div>
+
+
+
+<!-- =====================================================
+                    FOOTER MESSAGE
+===================================================== -->
+
+<section class="motivation-card">
+
+    <div class="motivation-icon">
+        <i class="fa-solid fa-seedling"></i>
+    </div>
+
+    <div>
+
+        <strong>
+            Every expert was once a beginner.
+        </strong>
+
+        <p>
+            Your consistency matters more than where you start.
+            Keep showing up. 🌱
+        </p>
+
+    </div>
+
+    <div class="motivation-progress">
+
+        <span>12 day streak</span>
+
+        <div>
+            <span style="width:78%"></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+                    EDIT PROFILE MODAL
+===================================================== -->
+
+<div
+    class="modal-overlay"
+    id="profileModal"
+>
+
+    <div class="modal">
+
+        <button
+            class="modal-close"
+            id="closeModal"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-header">
+
+            <div class="modal-icon">
+                <i class="fa-solid fa-user-pen"></i>
+            </div>
+
+            <div>
+
+                <h2>Edit Profile</h2>
+
+                <p>
+                    Keep your SkillSwap identity updated.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form id="profileForm">
+
+            <div class="modal-input">
+
+                <label>Name</label>
+
+                <input
+                    type="text"
+                    value="Manasa Gowri"
+                    id="profileName"
+                >
+
+            </div>
+
+
+            <div class="modal-input">
+
+                <label>Bio</label>
+
+                <textarea
+                    id="profileBio"
+                >Learning, sharing and growing one skill at a time.</textarea>
+
+            </div>
+
+
+            <div class="modal-input">
+
+                <label>Learning Goal</label>
+
+                <select id="learningGoal">
+
+                    <option>Artificial Intelligence</option>
+                    <option>Web Development</option>
+                    <option>Data Science</option>
+                    <option>UI/UX Design</option>
+                    <option>Cloud Computing</option>
+
+                </select>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="save-button"
+            >
+
+                Save Changes
+
+                <i class="fa-solid fa-check"></i>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                    TOAST
+===================================================== -->
+
+<div
+    class="toast"
+    id="toast"
+>
+
+    <div class="toast-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <div>
+
+        <strong id="toastTitle">
+            Success
+        </strong>
+
+        <p id="toastMessage">
+            Your changes were saved.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<script src="profile.js"></script>
+
+</body>
+</html>
